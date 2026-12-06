@@ -47,3 +47,7 @@ See [Current Cybersecurity Lab Environment](Lab/Current-Environment.md) for the 
 ## Learning rule
 
 Study → practise → document evidence → review mistakes → commit. Progress is marked complete only when supported by confirmed work; planned lessons and unverified practical results remain pending.
+
+## Daily Notes & Labs
+
+- [2026-12-06 — Common Ports & Protocols Lab](Networking/2026-12-06-Common-Ports-and-Protocols-Lab.md)
