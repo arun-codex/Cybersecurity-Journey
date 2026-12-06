@@ -5,4 +5,5 @@
 - **Day 3:** OSI Model (7 layers)
 - **Day 4:** TCP/IP Model vs. OSI Model
 - **Day 5 (In Progress):** IPv4 Addressing & Subnetting Basics
-  - Currently on **Video 3** of [IPv4 Addressing / Subnetting Playlist](https://youtube.com/playlist?list=PLIhvC56v63IKrRHh3gvZZBAGvsvOhwrRF&si=IKUX-Bcc1EFLBM9B)
+  - Playlist: [IPv4 Addressing / Subnetting Playlist](https://youtube.com/playlist?list=PLIhvC56v63IKrRHh3gvZZBAGvsvOhwrRF&si=IKUX-Bcc1EFLBM9B)
+  - Watched: Video 3 — *What is a Subnet Mask?*
