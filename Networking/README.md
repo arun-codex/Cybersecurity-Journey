@@ -14,14 +14,29 @@ Part of my cybersecurity learning journey, focused on networking foundations for
 | 6 | Introductory networking labs and ports/protocols | Planned |
 | 7 | Networking labs and weekly review | Planned |
 
-## Current focus
+## Current focus — Day 5
 
-Day 3 core assessment completed (25 November 2026): all seven layers recalled correctly; final test 7/8. Revisit packet vs. frame and encapsulation. Day 4 core assessment and revision completed — TCP/IP model (26 November 2026). [Day 4 study video](https://www.youtube.com/watch?v=CRdL1PcherM) watched; active recall 9/10 (90%), first final test 4.5/8 (56.25%). Targeted revision 5/5 (100%): ports, MAC addresses, IP/ICMP, encapsulation and SOC applications. Full independent OSI mapping has not been separately tested. Current: [Day 5 — IP addressing and subnetting basics](Day-05-IP-Addressing-and-Subnetting.md) (27 November 2026). [NetworkChuck's subnetting playlist](https://www.youtube.com/playlist?list=PLIhvC56v63IKrRHh3gvZZBAGvsvOhwrRF) selected; no episodes confirmed watched yet. [Day 3 study video](https://www.youtube.com/watch?v=AYgXr1dynKU) watched (learner confirmed). Oral practice remains unconfirmed.
+**Confirmed progress:** Five of nine episodes in NetworkChuck's subnetting playlist have been watched (Episodes 1–5), including IPv4 address introduction, IPv4 exhaustion, private IP addresses, subnetting exercises and subnet masks.
 
-**Week 1 progress: 4 of 7 days (57.1%).**
+**Remaining:** Episodes 6–9, independent subnetting calculations, and a knowledge assessment. Do not mark Day 5 complete until the concepts can be explained and the exercises are solved independently.
 
-Days 1 and 2 have retrospective learning documents based on the study plan and my reported completion. No unverified lab results or screenshots are included.
+### Previous assessments
+
+- **Day 3 — OSI Model:** final assessment 7/8 (87.5%); revisit packet vs. frame and encapsulation.
+- **Day 4 — TCP/IP Model:** first final test 4.5/8 (56.25%); targeted revision 5/5 (100%). Active recall 9/10 (90%). Full independent OSI mapping has not been separately tested.
+
+## Week 1 progress
+
+- Days 1–4: completed.
+- Day 5: in progress, 5/9 playlist episodes confirmed.
+- Days 6–7: planned.
+
+This is a learning-progress count, not a claim that every topic or practical skill is mastered.
 
 ## Learning approach
 
 Study → practise → write notes in my own words → review → commit to GitHub.
+
+## Lab environment
+
+See [Current Cybersecurity Lab Environment](../Lab/Current-Environment.md) for the latest documented Kali Linux/Xfce, WSL2, Docker Juice Shop and lab-safety context.
