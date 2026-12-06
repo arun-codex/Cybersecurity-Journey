@@ -1,11 +1,19 @@
 # Cybersecurity Journey — SOC / Blue Team Course
 
-A 6-month structured, self-paced course to build job-ready **SOC / Blue Team / Security Analyst** skills alongside BCA Semester 3 coursework.
+A 6-month structured, self-paced course to build job-ready **SOC / Blue Team / Security Analyst** skills alongside BCA coursework.
 
-- **Host OS:** Fedora Linux
-- **Primary Lane:** SOC / Blue Team (Networking, Linux, Windows/Sysmon, Wireshark, Nmap, SIEM, Incident Response, Python)
+- **Career direction:** SOC Analyst / Blue Team
+- **Primary study lane:** Networking, Linux, Windows/Sysmon, Wireshark, Nmap, SIEM, Incident Response and Python for Security.
+- **Current course checkpoint:** Month 1, Week 1 — Day 5 (IPv4 Addressing & Subnetting), in progress.
 
----
+## Current Progress
+
+- **Days 1–4:** Completed.
+- **Day 5:** In progress — 5 of 9 NetworkChuck subnetting playlist episodes confirmed watched.
+- **Day 6:** Introductory networking labs and ports/protocols — planned.
+- **Day 7:** Networking labs and weekly review — planned.
+
+See [Networking progress and assessments](Networking/README.md) and [Day 05 detailed notes](Networking/Day-05-IP-Addressing-and-Subnetting.md).
 
 ## Course Modules
 
@@ -18,16 +26,24 @@ A 6-month structured, self-paced course to build job-ready **SOC / Blue Team / S
 - [Day 05 — IP Addressing & Subnetting](Networking/Day-05-IP-Addressing-and-Subnetting.md) *(In Progress)*
 
 ### 2. Linux *(Upcoming — Week 3)*
-- Filesystem, permissions (`rwx`, `chmod`, `chown`), users/groups, processes, Bash
+- Filesystem, permissions (`rwx`, `chmod`, `chown`), users/groups, processes and Bash.
 
 ### 3. Security Fundamentals, Wireshark & Nmap *(Upcoming — Month 2)*
-- CIA triad, MITRE ATT&CK, Wireshark packet analysis, Nmap, OWASP Top 10
+- CIA triad, MITRE ATT&CK, Wireshark packet analysis, Nmap and OWASP Top 10.
 
 ### 4. SOC, Windows & Sysmon *(Upcoming — Month 3)*
-- Event Viewer, Sysmon telemetry, alert triage, first SOC investigation
+- Event Viewer, Sysmon telemetry, alert triage and first SOC investigation.
 
 ### 5. SIEM, Log Analysis & Python for Security *(Upcoming — Month 4)*
-- Microsoft Sentinel / Splunk, detections, Python log parsing & automation
+- Microsoft Sentinel / Splunk, detections, Python log parsing and automation.
 
 ### 6. Incident Response, Vulnerability Management & Digital Forensics *(Upcoming — Months 5–6)*
-- IR playbooks, CVE/CVSS, artifact & timeline analysis, portfolio projects
+- IR playbooks, CVE/CVSS, artifact and timeline analysis, portfolio projects.
+
+## Lab Environment
+
+See [Current Cybersecurity Lab Environment](Lab/Current-Environment.md) for the latest documented Kali Linux/Xfce, WSL2 Ubuntu, Docker Juice Shop and lab-safety notes.
+
+## Learning rule
+
+Study → practise → document evidence → review mistakes → commit. Progress is marked complete only when supported by confirmed work; planned lessons and unverified practical results remain pending.
