@@ -10,7 +10,7 @@ Part of my cybersecurity learning journey, focused on networking foundations for
 | 2 | [Linux environment exploration and networking introduction](Day-02-Networking-Introduction.md) | Completed |
 | 3 | [OSI Model](Day-03-OSI-Model.md) | Completed — 7/8 (87.5%) |
 | 4 | [TCP/IP model](Day-04-TCP-IP-Model.md) | Completed — first test 4.5/8; revision 5/5 (100%) |
-| 5 | [IP addressing and subnetting basics](Day-05-IP-Addressing-and-Subnetting.md) | In progress — playlist selected; 0/9 episodes confirmed |
+| 5 | [IP addressing and subnetting basics](Day-05-IP-Addressing-and-Subnetting.md) | In progress — 5/9 episodes watched |
 | 6 | Introductory networking labs and ports/protocols | Planned |
 | 7 | Networking labs and weekly review | Planned |
 
