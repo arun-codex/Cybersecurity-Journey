@@ -50,4 +50,5 @@ Study → practise → document evidence → review mistakes → commit. Progres
 
 ## Daily Notes & Labs
 
+- [2026-12-07 — Wireshark TCP Handshake & RST Analysis](Lab/2026-12-07-Wireshark-TCP-Handshake-and-RST-Analysis.md)
 - [2026-12-06 — Common Ports & Protocols Lab](Networking/2026-12-06-Common-Ports-and-Protocols-Lab.md)
