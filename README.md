@@ -24,7 +24,7 @@ See [Networking progress and assessments](Networking/README.md) and [Day 05 deta
 - [Day 03 — OSI Model](Networking/Day-03-OSI-Model.md)
 - [Day 04 — TCP/IP Model](Networking/Day-04-TCP-IP-Model.md)
 - [Day 05 — IP Addressing & Subnetting](Networking/Day-05-IP-Addressing-and-Subnetting.md) *(Completed)*
-- Day 06 — Networking Labs & Common Ports/Protocols *(In Progress)*
+- [Day 06 — Networking Labs & Common Ports/Protocols](Networking/Day-06-Networking-Labs-and-Ports.md) *(In Progress)*
 
 ### 2. Linux *(Upcoming — Week 3)*
 - Filesystem, permissions (`rwx`, `chmod`, `chown`), users/groups, processes and Bash.

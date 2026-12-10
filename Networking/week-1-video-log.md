@@ -7,7 +7,7 @@
 - **Day 5 (Completed):** IPv4 Addressing & Subnetting Basics
   - Playlist: [IPv4 Addressing / Subnetting Playlist](https://youtube.com/playlist?list=PLIhvC56v63IKrRHh3gvZZBAGvsvOhwrRF&si=IKUX-Bcc1EFLBM9B)
   - Watched: All 9/9 videos completed
-  - Additional Day 5 Videos:
+- **Day 6 (In Progress):** Introductory networking labs & common ports/protocols
+  - Watched:
     - https://www.youtube.com/watch?v=jX1pobYmZdE
     - https://www.youtube.com/watch?v=4I2AZ1by_sY
-- **Day 6 (In Progress):** Introductory networking labs & common ports/protocols

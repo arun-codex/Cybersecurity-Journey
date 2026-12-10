@@ -7,9 +7,6 @@
 ## Learning resource
 
 - [You Suck at Subnetting — NetworkChuck](https://www.youtube.com/playlist?list=PLIhvC56v63IKrRHh3gvZZBAGvsvOhwrRF)
-- Additional Day 5 Videos Watched:
-  - [Video 1](https://www.youtube.com/watch?v=jX1pobYmZdE)
-  - [Video 2](https://www.youtube.com/watch?v=4I2AZ1by_sY)
 - Playlist: 9 videos, approximately 2 hours 3 minutes at normal speed.
 - [Playlist listing and durations](https://playlistduration.com/playlist/PLIhvC56v63IKrRHh3gvZZBAGvsvOhwrRF) (indexed YouTube metadata; direct YouTube listing could not be retrieved).
 - Watched episodes: 9/9 confirmed (Episodes 1–9).
