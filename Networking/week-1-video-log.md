@@ -9,5 +9,5 @@
   - Watched: All 9/9 videos completed
 - **Day 6 (In Progress):** Introductory networking labs & common ports/protocols
   - Watched:
-    - https://www.youtube.com/watch?v=jX1pobYmZdE
-    - https://www.youtube.com/watch?v=4I2AZ1by_sY
+    - [Common Ports - CompTIA Network+ N10-009 - 1.4](https://www.youtube.com/watch?v=jX1pobYmZdE)
+    - [Every Network Protocol Explained in 18 Minutes](https://www.youtube.com/watch?v=4I2AZ1by_sY)

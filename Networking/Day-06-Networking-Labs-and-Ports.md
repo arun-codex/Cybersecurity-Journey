@@ -4,8 +4,8 @@
 **Track:** SOC / Blue Team
 
 ## Learning Resources
-- [Video 1](https://www.youtube.com/watch?v=jX1pobYmZdE)
-- [Video 2](https://www.youtube.com/watch?v=4I2AZ1by_sY)
+- [Common Ports - CompTIA Network+ N10-009 - 1.4](https://www.youtube.com/watch?v=jX1pobYmZdE)
+- [Every Network Protocol Explained in 18 Minutes](https://www.youtube.com/watch?v=4I2AZ1by_sY)
 
 ## Common Ports & Protocols Reference
 | Port | Service | Purpose |
