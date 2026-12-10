@@ -1,7 +1,7 @@
 # Day 05 — IP Addressing and Subnetting
 
 **Date:** 27 November 2026  
-**Status:** In progress — 5/9 episodes watched  
+**Status:** Completed — 9/9 episodes watched  
 **Track:** SOC / Blue Team
 
 ## Learning resource
@@ -9,7 +9,7 @@
 - [You Suck at Subnetting — NetworkChuck](https://www.youtube.com/playlist?list=PLIhvC56v63IKrRHh3gvZZBAGvsvOhwrRF)
 - Playlist: 9 videos, approximately 2 hours 3 minutes at normal speed.
 - [Playlist listing and durations](https://playlistduration.com/playlist/PLIhvC56v63IKrRHh3gvZZBAGvsvOhwrRF) (indexed YouTube metadata; direct YouTube listing could not be retrieved).
-- Watched episodes: 5/9 confirmed (Episodes 1–5).
+- Watched episodes: 9/9 confirmed (Episodes 1–9).
 
 ## Video progress
 
@@ -22,10 +22,10 @@ Topics are abbreviated from the indexed video titles.
 | 3 | Private IP addresses | 15:02 | Completed |
 | 4 | Subnetting exercises | 18:46 | Completed |
 | 5 | Subnet masks | 12:59 | Completed |
-| 6 | Home network subnetting | 9:40 | Pending |
-| 7 | Coffee shop subnetting | 14:31 | Pending |
-| 8 | Reverse subnetting | 8:26 | Pending |
-| 9 | Final test | 7:51 | Pending |
+| 6 | Home network subnetting | 9:40 | Completed |
+| 7 | Coffee shop subnetting | 14:31 | Completed |
+| 8 | Reverse subnetting | 8:26 | Completed |
+| 9 | Final test | 7:51 | Completed |
 
 ## Learning objectives
 

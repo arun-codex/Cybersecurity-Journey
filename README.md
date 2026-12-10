@@ -15,7 +15,8 @@ A 6-month structured, self-paced course to build job-ready **SOC / Blue Team / S
 - [Day 02 — Networking Introduction](Networking/Day-02-Networking-Introduction.md)
 - [Day 03 — OSI Model](Networking/Day-03-OSI-Model.md)
 - [Day 04 — TCP/IP Model](Networking/Day-04-TCP-IP-Model.md)
-- [Day 05 — IP Addressing & Subnetting](Networking/Day-05-IP-Addressing-and-Subnetting.md) *(In Progress)*
+- [Day 05 — IP Addressing & Subnetting](Networking/Day-05-IP-Addressing-and-Subnetting.md) *(Completed)*
+- Day 06 — Networking Labs & Common Ports/Protocols *(In Progress)*
 
 ### 2. Linux *(Upcoming — Week 3)*
 - Filesystem, permissions (`rwx`, `chmod`, `chown`), users/groups, processes, Bash
