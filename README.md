@@ -4,16 +4,16 @@ A 6-month structured, self-paced course to build job-ready **SOC / Blue Team / S
 
 - **Career direction:** SOC Analyst / Blue Team
 - **Primary study lane:** Networking, Linux, Windows/Sysmon, Wireshark, Nmap, SIEM, Incident Response and Python for Security.
-- **Current course checkpoint:** Month 1, Week 1 — Day 5 (IPv4 Addressing & Subnetting), in progress.
+- **Current course checkpoint:** Month 1, Week 1 — Day 6 (Intro to LAN completed; ports/protocols practice in progress).
 
 ## Current Progress
 
 - **Days 1–4:** Completed.
-- **Day 5:** In progress — 5 of 9 NetworkChuck subnetting playlist episodes confirmed watched.
-- **Day 6:** Introductory networking labs and ports/protocols — planned.
+- **Day 5:** Completed — 9 of 9 NetworkChuck subnetting playlist episodes confirmed watched.
+- **Day 6:** In progress — completed TryHackMe [Intro to LAN](https://tryhackme.com/room/introtolan) on 2026-12-11; common ports/protocols practice and packet exercises remain.
 - **Day 7:** Networking labs and weekly review — planned.
 
-See [Networking progress and assessments](Networking/README.md) and [Day 05 detailed notes](Networking/Day-05-IP-Addressing-and-Subnetting.md).
+See [Networking progress and assessments](Networking/README.md) and [Day 06 detailed notes](Networking/Day-06-Networking-Labs-and-Ports.md).
 
 ## Course Modules
 
@@ -24,7 +24,7 @@ See [Networking progress and assessments](Networking/README.md) and [Day 05 deta
 - [Day 03 — OSI Model](Networking/Day-03-OSI-Model.md)
 - [Day 04 — TCP/IP Model](Networking/Day-04-TCP-IP-Model.md)
 - [Day 05 — IP Addressing & Subnetting](Networking/Day-05-IP-Addressing-and-Subnetting.md) *(Completed)*
-- [Day 06 — Networking Labs & Common Ports/Protocols](Networking/Day-06-Networking-Labs-and-Ports.md) *(In Progress)*
+- [Day 06 — Networking Labs & Common Ports/Protocols](Networking/Day-06-Networking-Labs-and-Ports.md) *(In Progress — Intro to LAN completed)*
 
 ### 2. Linux *(Upcoming — Week 3)*
 - Filesystem, permissions (`rwx`, `chmod`, `chown`), users/groups, processes and Bash.
