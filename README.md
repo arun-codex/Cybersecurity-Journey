@@ -4,16 +4,29 @@ A 6-month structured, self-paced course to build job-ready **SOC / Blue Team / S
 
 - **Career direction:** SOC Analyst / Blue Team
 - **Primary study lane:** Networking, Linux, Windows/Sysmon, Wireshark, Nmap, SIEM, Incident Response and Python for Security.
-- **Current course checkpoint:** Month 1, Week 1 — Day 5 (IPv4 Addressing & Subnetting), in progress.
+- **Current course checkpoint:** Month 1, Week 1 — Day 6 (Intro to LAN completed; ports/protocols practice in progress).
 
 ## Current Progress
 
 - **Days 1–4:** Completed.
-- **Day 5:** In progress — 5 of 9 NetworkChuck subnetting playlist episodes confirmed watched.
-- **Day 6:** Introductory networking labs and ports/protocols — planned.
+- **Day 5:** Completed — 9 of 9 NetworkChuck subnetting playlist episodes confirmed watched.
+- **Day 6:** In progress — completed TryHackMe [Intro to LAN](https://tryhackme.com/room/introtolan) on 2026-12-11; common ports/protocols practice and packet exercises remain.
 - **Day 7:** Networking labs and weekly review — planned.
 
-See [Networking progress and assessments](Networking/README.md) and [Day 05 detailed notes](Networking/Day-05-IP-Addressing-and-Subnetting.md).
+## Course Progress
+
+| Module | Focus areas | Timeline | Status |
+|---|---|---:|---|
+| [Networking](Networking/README.md) | OSI/TCP-IP models, IP addressing, subnetting, ports, protocols and packet analysis | Month 1 | 🟡 In progress |
+| Linux | Filesystem, permissions, users/groups, processes and Bash | Week 3 | ⚪ Upcoming |
+| Security Fundamentals, Wireshark & Nmap | CIA triad, MITRE ATT&CK, Wireshark, Nmap and OWASP Top 10 | Month 2 | ⚪ Upcoming |
+| SOC, Windows & Sysmon | Event Viewer, Sysmon telemetry, alert triage and SOC investigations | Month 3 | ⚪ Upcoming |
+| SIEM, Log Analysis & Python | Microsoft Sentinel/Splunk, detections, log parsing and automation | Month 4 | ⚪ Upcoming |
+| Incident Response, Vulnerability Management & Digital Forensics | IR playbooks, CVE/CVSS, artifact analysis and portfolio projects | Months 5–6 | ⚪ Upcoming |
+
+**Status key:** ✅ Completed · 🟡 In progress · ⚪ Upcoming
+
+See [Networking progress and assessments](Networking/README.md) and [Day 06 detailed notes](Networking/Day-06-Networking-Labs-and-Ports.md).
 
 ## Course Modules
 
@@ -24,7 +37,7 @@ See [Networking progress and assessments](Networking/README.md) and [Day 05 deta
 - [Day 03 — OSI Model](Networking/Day-03-OSI-Model.md)
 - [Day 04 — TCP/IP Model](Networking/Day-04-TCP-IP-Model.md)
 - [Day 05 — IP Addressing & Subnetting](Networking/Day-05-IP-Addressing-and-Subnetting.md) *(Completed)*
-- [Day 06 — Networking Labs & Common Ports/Protocols](Networking/Day-06-Networking-Labs-and-Ports.md) *(In Progress)*
+- [Day 06 — Networking Labs & Common Ports/Protocols](Networking/Day-06-Networking-Labs-and-Ports.md) *(In Progress — Intro to LAN completed)*
 
 ### 2. Linux *(Upcoming — Week 3)*
 - Filesystem, permissions (`rwx`, `chmod`, `chown`), users/groups, processes and Bash.
@@ -51,6 +64,7 @@ Study → practise → document evidence → review mistakes → commit. Progres
 
 ## Daily Notes & Labs
 
+- [2026-12-12 — Linux Auth Log Triage: SSH Brute-Force & Sudo Abuse](Lab/2026-12-12-Linux-Auth-Log-Brute-Force-Triage.md)
 - [2026-12-10 — DNS Tunneling & Exfiltration Detection](Lab/2026-12-10-DNS-Tunneling-and-Exfiltration-Detection.md)
 - [2026-12-07 — Wireshark TCP Handshake & RST Analysis](Lab/2026-12-07-Wireshark-TCP-Handshake-and-RST-Analysis.md)
 - [2026-12-06 — Common Ports & Protocols Lab](Networking/2026-12-06-Common-Ports-and-Protocols-Lab.md)
