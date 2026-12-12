@@ -13,6 +13,19 @@ A 6-month structured, self-paced course to build job-ready **SOC / Blue Team / S
 - **Day 6:** In progress — completed TryHackMe [Intro to LAN](https://tryhackme.com/room/introtolan) on 2026-12-11; common ports/protocols practice and packet exercises remain.
 - **Day 7:** Networking labs and weekly review — planned.
 
+## Course Progress
+
+| Module | Focus areas | Timeline | Status |
+|---|---|---:|---|
+| [Networking](Networking/README.md) | OSI/TCP-IP models, IP addressing, subnetting, ports, protocols and packet analysis | Month 1 | 🟡 In progress |
+| Linux | Filesystem, permissions, users/groups, processes and Bash | Week 3 | ⚪ Upcoming |
+| Security Fundamentals, Wireshark & Nmap | CIA triad, MITRE ATT&CK, Wireshark, Nmap and OWASP Top 10 | Month 2 | ⚪ Upcoming |
+| SOC, Windows & Sysmon | Event Viewer, Sysmon telemetry, alert triage and SOC investigations | Month 3 | ⚪ Upcoming |
+| SIEM, Log Analysis & Python | Microsoft Sentinel/Splunk, detections, log parsing and automation | Month 4 | ⚪ Upcoming |
+| Incident Response, Vulnerability Management & Digital Forensics | IR playbooks, CVE/CVSS, artifact analysis and portfolio projects | Months 5–6 | ⚪ Upcoming |
+
+**Status key:** ✅ Completed · 🟡 In progress · ⚪ Upcoming
+
 See [Networking progress and assessments](Networking/README.md) and [Day 06 detailed notes](Networking/Day-06-Networking-Labs-and-Ports.md).
 
 ## Course Modules
