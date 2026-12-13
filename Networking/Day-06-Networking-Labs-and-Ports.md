@@ -1,6 +1,6 @@
 # Day 06 — Networking Labs & Common Ports/Protocols
 
-**Status:** In progress — TryHackMe Intro to LAN completed; common-ports practice remains  
+**Status:** Completed — TryHackMe Intro to LAN, networking videos, packet exercises and final assessment completed
 **Track:** SOC / Blue Team  
 **Date logged:** 2026-12-11
 
@@ -65,9 +65,15 @@ The common DHCP allocation sequence is **DORA**:
 
 - [x] Learner-confirmed completion of the TryHackMe Intro to LAN room.
 - [x] Documented the room's core topics: LAN topologies, switches/routers, subnetting, ARP and DHCP.
+- [x] Watched the common-ports and protocols video: [CompTIA Network+ N10-009 — 1.4](https://www.youtube.com/watch?v=jX1pobYmZdE) (learner-confirmed on 2026-12-13).
+- [x] Watched [Every Network Protocol Explained in 18 Minutes](https://www.youtube.com/watch?v=4I2AZ1by_sY) (learner-confirmed on 2026-12-13).
+- [x] Demonstrated the DHCP DORA sequence in active recall: Discover, Offer, Request and ACK (learner-confirmed on 2026-12-13).
+- [x] Completed the main Day 6 knowledge review through active recall: ARP, DHCP, DNS, gateway behavior and common ports (learner-confirmed on 2026-12-13).
+- [x] Completed the final Day 6 assessment on 2026-12-13: 6/8 independent first attempts; 8/8 after correction and explanation. Review points: ARP spoofing terminology and HTTPS uses port 443.
 - [ ] Record a separate knowledge-check score.
-- [ ] Add hands-on packet evidence (for example, inspect ARP and DHCP traffic in Wireshark).
-- [ ] Complete/review the common ports and protocols practice listed below.
+- [x] Captured and inspected ARP traffic on `wlan0`; saved evidence as `Lab/day6-arp-capture.pcapng` (learner-confirmed on 2026-12-13).
+- [x] Captured and inspected DHCP traffic on `wlan0`; saved evidence as `Lab/day6-dhcp-capture.pcapng` (learner-confirmed on 2026-12-13).
+- [ ] Complete/review common-ports practice with active recall.
 
 No score, flag value or independent practical result is claimed here because none was supplied.
 
@@ -83,6 +89,37 @@ No score, flag value or independent practical result is claimed here because non
 | 80 | HTTP | Unencrypted web traffic |
 | 443 | HTTPS | Encrypted web traffic (TLS) |
 
+## ARP practical evidence
+
+The active route uses `wlan0`:
+
+```text
+default via 192.168.1.1 dev wlan0 src 192.168.1.8
+```
+
+Capturing on `eth0` produced no packets because it is not the active interface. Capturing on `wlan0` produced repeated request/reply pairs:
+
+```text
+ARP, Request who-has 192.168.1.8 tell 192.168.1.1
+ARP, Reply 192.168.1.8 is-at d0:c6:37:9d:b6:0b
+```
+
+The capture produced 10 packets with zero drops and was saved at `Lab/day6-arp-capture.pcapng` (1.6 MB).
+
+## DHCP practical evidence
+
+Wireshark was filtered with `dhcp || bootp` on `wlan0`. The capture showed a DHCP Request from `0.0.0.0` to `255.255.255.255`, followed by a DHCP ACK from `192.168.1.1` to `192.168.1.8`. This represents a lease request/renewal exchange; the full Discover and Offer were not visible in this capture.
+
+The capture was saved at `Lab/day6-dhcp-capture.pcapng` (724.4 KB).
+
+The socket check also confirmed the DHCP endpoints:
+
+```text
+192.168.1.8%wlan0:68  192.168.1.1:67  users:(("NetworkManager",pid=1052,...))
+```
+
+This confirms the client uses UDP port 68 and the DHCP server uses UDP port 67.
+
 ## Learning Resources
 
 - [TryHackMe — Intro to LAN](https://tryhackme.com/room/introtolan)
@@ -91,6 +128,6 @@ No score, flag value or independent practical result is claimed here because non
 
 ## Next steps
 
-1. Finish the common-port review and practise identifying services from port numbers.
+1. Practise identifying services from port numbers using active recall.
 2. Capture a DHCP lease sequence and ARP request/reply in Wireshark.
 3. Continue to the OSI Model room and connect LAN concepts to Layers 2 and 3.
