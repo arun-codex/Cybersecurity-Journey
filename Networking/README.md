@@ -42,6 +42,10 @@ The learner also confirmed completion of the [Common Ports — CompTIA Network+ 
 - Day 6: completed — Intro to LAN, both networking videos, ARP/DHCP packet captures, knowledge review and final assessment completed.
 - Day 7: completed — Week 1 networking labs and review assessment.
 
+## Next module
+
+Day 8 begins Linux fundamentals. See [Day 08 — Linux Fundamentals](../Linux/Day-08-Linux-Fundamentals.md).
+
 This is a learning-progress count, not a claim that every topic or practical skill is mastered.
 
 ## Learning approach
