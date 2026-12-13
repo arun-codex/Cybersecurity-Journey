@@ -46,6 +46,7 @@ Use NetworkChuck's [Linux for Hackers](https://www.youtube.com/watch?v=VbEx7B_PT
 - [x] Completed OverTheWire Bandit Level 2: handled a filename beginning and ending with dashes and spaces using `cat -- "--spaces in this filename--"` (learner-confirmed on 2026-12-13). Passwords are intentionally not stored in the repository.
 - [x] Completed OverTheWire Bandit Level 3: located the hidden file in `inhere` and read the Level 4 credential (learner-confirmed on 2026-12-13). Passwords are intentionally not stored in the repository.
 - [x] Completed OverTheWire Bandit Level 4: identified the only human-readable file in `inhere` and read the Level 5 credential (learner-confirmed on 2026-12-13). Passwords are intentionally not stored in the repository.
+- [x] Watched NetworkChuck's [Linux for Hackers — EP3: HELP for when you suck at Linux](https://www.youtube.com/watch?v=VbEx7B_PTOE&list=PLIhvC56v63IJIujb5cyE13oLuyORZpdkL&index=3) (learner-confirmed on 2026-12-14).
 
 ## Next task
 
