@@ -12,7 +12,7 @@ Part of my cybersecurity learning journey, focused on networking foundations for
 | 4 | [TCP/IP model](Day-04-TCP-IP-Model.md) | Completed — first test 4.5/8; revision 5/5 (100%) |
 | 5 | [IP addressing and subnetting basics](Day-05-IP-Addressing-and-Subnetting.md) | Completed — 9/9 episodes watched |
 | 6 | [Introductory networking labs and ports/protocols](Day-06-Networking-Labs-and-Ports.md) | Completed — labs, packet captures and final assessment |
-| 7 | Networking labs and weekly review | Planned |
+| 7 | [Networking labs and weekly review](Day-07-Networking-Labs-and-Weekly-Review.md) | In progress |
 
 ## Current focus — Day 6
 
@@ -26,7 +26,7 @@ Topics documented:
 - DHCP address assignment and the DORA sequence (Discover, Offer, Request, ACK).
 - Security relevance: ARP spoofing, rogue DHCP servers and network segmentation.
 
-The room is marked complete based on the learner's confirmation. No room score or flag value has been recorded because none was provided. Day 6 remains in progress until the separate common-ports/protocols practice and planned packet exercises are completed.
+The room is marked complete based on the learner's confirmation. No room score or flag value has been recorded because none was provided.
 
 The learner also confirmed completion of the [Common Ports — CompTIA Network+ N10-009 — 1.4](https://www.youtube.com/watch?v=jX1pobYmZdE) video and [Every Network Protocol Explained in 18 Minutes](https://www.youtube.com/watch?v=4I2AZ1by_sY) on 2026-12-13. ARP and DHCP packet captures were completed and saved in `Lab/`; the final assessment was completed with 6/8 independent first attempts and 8/8 after correction.
 
@@ -40,7 +40,7 @@ The learner also confirmed completion of the [Common Ports — CompTIA Network+ 
 - Days 1–4: completed.
 - Day 5: completed — 9/9 playlist episodes watched.
 - Day 6: completed — Intro to LAN, both networking videos, ARP/DHCP packet captures, knowledge review and final assessment completed.
-- Day 7: planned.
+- Day 7: in progress — Week 1 networking labs and review.
 
 This is a learning-progress count, not a claim that every topic or practical skill is mastered.
 
