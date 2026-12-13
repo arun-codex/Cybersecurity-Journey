@@ -38,7 +38,8 @@ Use [OverTheWire Bandit](https://overthewire.org/wargames/bandit/) as the hands-
 - [x] Explained absolute versus relative paths.
 - [x] Explained `pwd`, `ls` and `cd`.
 - [x] Completed OverTheWire Bandit Level 0: connected over SSH, inspected `/home/bandit0`, listed hidden files, and read `readme` to obtain the next level credential (learner-confirmed on 2026-12-13). Passwords are intentionally not stored in the repository.
+- [x] Completed OverTheWire Bandit Level 1: connected as `bandit1` and safely read the file named `-` with `cat ./-` (learner-confirmed on 2026-12-13). Passwords are intentionally not stored in the repository.
 
 ## Next task
 
-Continue with OverTheWire Bandit Level 1 using the credential obtained from Level 0.
+Continue with OverTheWire Bandit Level 2 using the credential obtained from Level 1.
