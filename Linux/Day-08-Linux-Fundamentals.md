@@ -33,6 +33,8 @@
 
 Use [OverTheWire Bandit](https://overthewire.org/wargames/bandit/) as the hands-on Linux path. Bandit is designed for absolute beginners and starts at Level 0, with each completed level providing the information needed to begin the next one.
 
+Use [LearnInfra — Linux](https://learninfra.dev/topics/linux) as the guided practice resource. It covers filesystem work, permissions, users, processes, text tools, systemd services and logs through interactive lessons.
+
 ## Confirmed learning
 
 - [x] Explained absolute versus relative paths.
