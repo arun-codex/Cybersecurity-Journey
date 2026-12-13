@@ -35,6 +35,8 @@ Use [OverTheWire Bandit](https://overthewire.org/wargames/bandit/) as the hands-
 
 Use [LearnInfra — Linux](https://learninfra.dev/topics/linux) as the guided practice resource. It covers filesystem work, permissions, users, processes, text tools, systemd services and logs through interactive lessons.
 
+Use NetworkChuck's [Linux for Hackers](https://www.youtube.com/watch?v=VbEx7B_PTOE&list=PLIhvC56v63IJIujb5cyE13oLuyORZpdkL) playlist as the video track. The playlist contains 10 videos and approximately 3 hours 28 minutes of material, so it will be spread across multiple study sessions rather than rushed into one day.
+
 ## Confirmed learning
 
 - [x] Explained absolute versus relative paths.
