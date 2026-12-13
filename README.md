@@ -11,7 +11,7 @@ A 6-month structured, self-paced course to build job-ready **SOC / Blue Team / S
 - **Days 1–4:** Completed.
 - **Day 5:** Completed — 9 of 9 NetworkChuck subnetting playlist episodes confirmed watched.
 - **Day 6:** Completed — TryHackMe [Intro to LAN](https://tryhackme.com/room/introtolan), networking videos, ARP/DHCP packet captures and final assessment completed.
-- **Day 7:** Networking labs and weekly review — in progress.
+- **Day 7:** Networking labs and weekly review — completed.
 
 ## Course Progress
 
@@ -39,6 +39,7 @@ See [Networking progress and assessments](Networking/README.md) and [Day 06 deta
 - [Day 05 — IP Addressing & Subnetting](Networking/Day-05-IP-Addressing-and-Subnetting.md) *(Completed)*
 - [Day 06 — Networking Labs & Common Ports/Protocols](Networking/Day-06-Networking-Labs-and-Ports.md) *(Completed)*
 - [Day 07 — Networking Labs & Weekly Review](Networking/Day-07-Networking-Labs-and-Weekly-Review.md) *(In Progress)*
+- [Day 07 — Networking Labs & Weekly Review](Networking/Day-07-Networking-Labs-and-Weekly-Review.md) *(Completed)*
 
 ### 2. Linux *(Upcoming — Week 3)*
 - Filesystem, permissions (`rwx`, `chmod`, `chown`), users/groups, processes and Bash.
