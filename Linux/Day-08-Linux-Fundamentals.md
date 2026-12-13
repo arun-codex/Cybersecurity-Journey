@@ -40,6 +40,8 @@ Use [OverTheWire Bandit](https://overthewire.org/wargames/bandit/) as the hands-
 - [x] Completed OverTheWire Bandit Level 0: connected over SSH, inspected `/home/bandit0`, listed hidden files, and read `readme` to obtain the next level credential (learner-confirmed on 2026-12-13). Passwords are intentionally not stored in the repository.
 - [x] Completed OverTheWire Bandit Level 1: connected as `bandit1` and safely read the file named `-` with `cat ./-` (learner-confirmed on 2026-12-13). Passwords are intentionally not stored in the repository.
 - [x] Completed OverTheWire Bandit Level 2: handled a filename beginning and ending with dashes and spaces using `cat -- "--spaces in this filename--"` (learner-confirmed on 2026-12-13). Passwords are intentionally not stored in the repository.
+- [x] Completed OverTheWire Bandit Level 3: located the hidden file in `inhere` and read the Level 4 credential (learner-confirmed on 2026-12-13). Passwords are intentionally not stored in the repository.
+- [x] Completed OverTheWire Bandit Level 4: identified the only human-readable file in `inhere` and read the Level 5 credential (learner-confirmed on 2026-12-13). Passwords are intentionally not stored in the repository.
 
 ## Next task
 
