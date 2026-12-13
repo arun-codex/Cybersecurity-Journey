@@ -47,7 +47,9 @@ Use NetworkChuck's [Linux for Hackers](https://www.youtube.com/watch?v=VbEx7B_PT
 - [x] Completed OverTheWire Bandit Level 3: located the hidden file in `inhere` and read the Level 4 credential (learner-confirmed on 2026-12-13). Passwords are intentionally not stored in the repository.
 - [x] Completed OverTheWire Bandit Level 4: identified the only human-readable file in `inhere` and read the Level 5 credential (learner-confirmed on 2026-12-13). Passwords are intentionally not stored in the repository.
 - [x] Watched NetworkChuck's [Linux for Hackers — EP1: FREE Linux course for beginners](https://youtu.be/VbEx7B_PTOE) (learner-confirmed on 2026-12-14).
+- [x] Watched NetworkChuck's [Linux for Hackers — EP2: The Linux File System explained](https://youtu.be/A3G-3hp88mo) (learner-confirmed on 2026-12-14).
+- [x] Practised filesystem navigation: verified `/home/codex/Cybersecurity-Journey/Linux`, moved through parent directories to `/`, inspected `/` and `/bin`, and used `whoami` and `pwd` (learner-confirmed on 2026-12-14).
 
 ## Next task
 
-Continue with OverTheWire Bandit Level 2 using the credential obtained from Level 1.
+Continue with OverTheWire Bandit Level 5 using the credential obtained from Level 4.
