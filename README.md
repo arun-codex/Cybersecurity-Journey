@@ -38,7 +38,6 @@ See [Networking progress and assessments](Networking/README.md) and [Day 06 deta
 - [Day 04 — TCP/IP Model](Networking/Day-04-TCP-IP-Model.md)
 - [Day 05 — IP Addressing & Subnetting](Networking/Day-05-IP-Addressing-and-Subnetting.md) *(Completed)*
 - [Day 06 — Networking Labs & Common Ports/Protocols](Networking/Day-06-Networking-Labs-and-Ports.md) *(Completed)*
-- [Day 07 — Networking Labs & Weekly Review](Networking/Day-07-Networking-Labs-and-Weekly-Review.md) *(In Progress)*
 - [Day 07 — Networking Labs & Weekly Review](Networking/Day-07-Networking-Labs-and-Weekly-Review.md) *(Completed)*
 
 ### 2. Linux *(Upcoming — Week 3)*
