@@ -35,6 +35,10 @@ ss -tulpn
 - Identify listening TCP/UDP sockets with `ss`.
 - Explain how a SOC analyst could use process, service and socket evidence.
 
+## Confirmed learning
+
+- [x] Watched NetworkChuck's [Linux for Hackers — EP3: HELP for when you suck at Linux](https://youtu.be/Y17KTiJLcyQ) (learner-confirmed on 2026-12-15). Topics included terminal help, `ps`, `man`, `-h` and `apropos`.
+
 ## Completion checklist
 
 - [ ] Explain users, groups and `/etc/passwd`.
