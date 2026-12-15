@@ -42,7 +42,7 @@ See [Networking progress and assessments](Networking/README.md) and [Day 06 deta
 - [Day 07 — Networking Labs & Weekly Review](Networking/Day-07-Networking-Labs-and-Weekly-Review.md) *(Completed)*
 
 ### 2. Linux *(Upcoming — Week 3)*
-- [Day 08 — Linux Fundamentals](Linux/Day-08-Linux-Fundamentals.md) *(In Progress — OverTheWire Bandit)*
+- [Day 08 — Linux Fundamentals](Linux/Day-08-Linux-Fundamentals.md) *(In Progress — Linux fundamentals practice)*
 - Filesystem, permissions (`rwx`, `chmod`, `chown`), users/groups, processes and Bash.
 
 ### 3. Security Fundamentals, Wireshark & Nmap *(Upcoming — Month 2)*
