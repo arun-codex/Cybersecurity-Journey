@@ -1,6 +1,6 @@
 # Day 08 — Linux Fundamentals
 
-**Status:** In progress
+**Status:** In progress — carried forward while Day 9 begins
 **Date started:** 2026-12-13
 **Track:** SOC / Blue Team
 

@@ -1,0 +1,49 @@
+# Day 09 — Linux Users, Processes & Services
+
+**Status:** In progress
+**Date started:** 2026-12-15
+**Track:** SOC / Blue Team
+
+## Objectives
+
+- Understand Linux users, groups and account records.
+- Practise ownership and permission reasoning.
+- Inspect running processes and identify process owners.
+- Inspect services, logs and listening sockets.
+- Connect these commands to SOC investigation tasks.
+
+## Commands to practise
+
+```bash
+whoami
+id
+groups
+getent passwd
+ps aux
+pgrep -a process-name
+top
+systemctl status service-name
+journalctl -u service-name
+ss -tulpn
+```
+
+## Practical exercises
+
+- Inspect the current user and group memberships.
+- Find a process, identify its owner and observe its PID.
+- Check a safe system service and read recent journal entries.
+- Identify listening TCP/UDP sockets with `ss`.
+- Explain how a SOC analyst could use process, service and socket evidence.
+
+## Completion checklist
+
+- [ ] Explain users, groups and `/etc/passwd`.
+- [ ] Explain ownership and permission effects.
+- [ ] Inspect processes and process owners.
+- [ ] Inspect services and journal logs.
+- [ ] Inspect listening sockets.
+- [ ] Complete the Day 9 assessment.
+
+## Day 8 carryover
+
+Day 8 remains incomplete. File operations, permissions practice, the remaining Linux video lessons and the final Day 8 assessment are still pending.

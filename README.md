@@ -4,7 +4,7 @@ A 6-month structured, self-paced course to build job-ready **SOC / Blue Team / S
 
 - **Career direction:** SOC Analyst / Blue Team
 - **Primary study lane:** Networking, Linux, Windows/Sysmon, Wireshark, Nmap, SIEM, Incident Response and Python for Security.
-- **Current course checkpoint:** Month 1, Week 2 — Day 8 (Linux fundamentals in progress).
+- **Current course checkpoint:** Month 1, Week 2 — Day 9 (Linux users, processes and services in progress).
 
 ## Current Progress
 
@@ -13,6 +13,7 @@ A 6-month structured, self-paced course to build job-ready **SOC / Blue Team / S
 - **Day 6:** Completed — TryHackMe [Intro to LAN](https://tryhackme.com/room/introtolan), networking videos, ARP/DHCP packet captures and final assessment completed.
 - **Day 7:** Networking labs and weekly review — completed.
 - **Day 8:** Linux fundamentals — in progress.
+- **Day 9:** Linux users, processes and services — in progress.
 
 ## Course Progress
 
@@ -43,6 +44,7 @@ See [Networking progress and assessments](Networking/README.md) and [Day 06 deta
 
 ### 2. Linux *(Upcoming — Week 3)*
 - [Day 08 — Linux Fundamentals](Linux/Day-08-Linux-Fundamentals.md) *(In Progress — Linux fundamentals practice)*
+- [Day 09 — Linux Users, Processes & Services](Linux/Day-09-Linux-Users-Processes-Services.md) *(In Progress)*
 - Filesystem, permissions (`rwx`, `chmod`, `chown`), users/groups, processes and Bash.
 
 ### 3. Security Fundamentals, Wireshark & Nmap *(Upcoming — Month 2)*
