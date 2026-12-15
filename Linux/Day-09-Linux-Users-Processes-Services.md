@@ -38,6 +38,7 @@ ss -tulpn
 ## Confirmed learning
 
 - [x] Watched NetworkChuck's [Linux for Hackers — EP3: HELP for when you suck at Linux](https://youtu.be/Y17KTiJLcyQ) (learner-confirmed on 2026-12-15). Topics included terminal help, `ps`, `man`, `-h` and `apropos`.
+- [x] Watched NetworkChuck's [Linux for Hackers — EP4: sudo = POWER!!](https://youtu.be/jwnvKOjmtEA) (learner-confirmed on 2026-12-15). Topic: managing Linux users and privileged commands.
 
 ## Completion checklist
 
