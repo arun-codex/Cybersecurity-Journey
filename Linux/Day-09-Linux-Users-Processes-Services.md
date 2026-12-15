@@ -39,6 +39,13 @@ ss -tulpn
 
 - [x] Watched NetworkChuck's [Linux for Hackers — EP3: HELP for when you suck at Linux](https://youtu.be/Y17KTiJLcyQ) (learner-confirmed on 2026-12-15). Topics included terminal help, `ps`, `man`, `-h` and `apropos`.
 - [x] Watched NetworkChuck's [Linux for Hackers — EP4: sudo = POWER!!](https://youtu.be/jwnvKOjmtEA) (learner-confirmed on 2026-12-15). Topic: managing Linux users and privileged commands.
+- [x] Practised Linux system inspection on 2026-12-16: used `ps`, `pwd`, `id`, `hostname`, `uname -a`, `ip`, `ifconfig` and `netstat` to inspect processes, identity, kernel, interfaces and active connections.
+
+### Practical corrections
+
+- `cd..` failed because the shell requires a space: `cd ..`.
+- `su root` failed because the root password was not accepted; this is separate from the user's `sudo` permission.
+- `sudo root` failed because `root` is not a command. Use `sudo <command>`, or `sudo -i` for an administrative shell when appropriate.
 
 ## Completion checklist
 
