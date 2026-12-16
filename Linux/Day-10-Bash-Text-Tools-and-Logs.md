@@ -36,6 +36,10 @@ head
 - Find files by name, type and modification time.
 - Inspect recent journal entries and explain their timestamps.
 
+## Confirmed learning
+
+- [x] Watched NetworkChuck's [Linux for Hackers — EP5: apt, dpkg, Git and Python pip](https://youtu.be/vX3krP6JmOY) (learner-confirmed on 2026-12-16). Topics included Linux package managers, repositories, updates, removal, Git cloning and Python package installation.
+
 ## Completion checklist
 
 - [ ] Explain pipes, redirection and exit status.
