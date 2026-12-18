@@ -39,6 +39,7 @@ head
 ## Confirmed learning
 
 - [x] Watched NetworkChuck's [Linux for Hackers — EP5: apt, dpkg, Git and Python pip](https://youtu.be/vX3krP6JmOY) (learner-confirmed on 2026-12-16). Topics included Linux package managers, repositories, updates, removal, Git cloning and Python package installation.
+- [x] Watched NetworkChuck's [Linux for Hackers — EP6: start, stop, restart Linux services](https://youtu.be/wOWhfNB_r-0) (learner-confirmed on 2026-12-18). Topic: Linux services and daemons.
 
 ## Completion checklist
 
