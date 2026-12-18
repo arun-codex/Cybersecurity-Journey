@@ -40,6 +40,7 @@ ss -tulpn
 - [x] Watched NetworkChuck's [Linux for Hackers — EP3: HELP for when you suck at Linux](https://youtu.be/Y17KTiJLcyQ) (learner-confirmed on 2026-12-15). Topics included terminal help, `ps`, `man`, `-h` and `apropos`.
 - [x] Watched NetworkChuck's [Linux for Hackers — EP4: sudo = POWER!!](https://youtu.be/jwnvKOjmtEA) (learner-confirmed on 2026-12-15). Topic: managing Linux users and privileged commands.
 - [x] Practised Linux system inspection on 2026-12-16: used `ps`, `pwd`, `id`, `hostname`, `uname -a`, `ip`, `ifconfig` and `netstat` to inspect processes, identity, kernel, interfaces and active connections.
+- [x] Practised process filtering on 2026-12-18 with `ps`, `ps -aux` and `ps -aux | grep sublime`; the result showed no Sublime process, only the `grep` search command.
 
 ### Practical corrections
 
