@@ -65,6 +65,10 @@ See [Networking progress and assessments](Networking/README.md) and [Day 06 deta
 
 See [Current Cybersecurity Lab Environment](Lab/Current-Environment.md) for the latest documented Kali Linux/Xfce, WSL2 Ubuntu, Docker Juice Shop and lab-safety notes.
 
+## Learning method
+
+Use the [Cybersecurity Learning Method](Learning/Cybersecurity-Learning-Method.md) for every practical. Understand the command, its purpose, the evidence, and the security conclusion before marking a topic complete.
+
 ## Learning rule
 
 Study → practise → document evidence → review mistakes → commit. Progress is marked complete only when supported by confirmed work; planned lessons and unverified practical results remain pending.
