@@ -4,7 +4,7 @@ A 6-month structured, self-paced course to build job-ready **SOC / Blue Team / S
 
 - **Career direction:** SOC Analyst / Blue Team
 - **Primary study lane:** Networking, Linux, Windows/Sysmon, Wireshark, Nmap, SIEM, Incident Response and Python for Security.
-- **Current course checkpoint:** Month 1, Week 2 — Day 10 (Bash, text tools and logs in progress).
+- **Current course checkpoint:** Month 1, Week 3 — Day 10 (Bash, text tools and logs in progress).
 
 ## Current Progress
 
@@ -12,16 +12,16 @@ A 6-month structured, self-paced course to build job-ready **SOC / Blue Team / S
 - **Day 5:** Completed — 9 of 9 NetworkChuck subnetting playlist episodes confirmed watched.
 - **Day 6:** Completed — TryHackMe [Intro to LAN](https://tryhackme.com/room/introtolan), networking videos, ARP/DHCP packet captures and final assessment completed.
 - **Day 7:** Networking labs and weekly review — completed.
-- **Day 8:** Linux fundamentals — in progress.
-- **Day 9:** Linux users, processes and services — in progress.
-- **Day 10:** Bash, text tools and logs — in progress.
+- **Day 8:** Linux fundamentals — incomplete carryover.
+- **Day 9:** Linux users, processes and services — in progress; users/groups, permissions, services, sockets and assessment remain.
+- **Day 10:** Bash, text tools and logs — in progress; practical log-analysis exercise and assessment remain.
 
 ## Course Progress
 
 | Module | Focus areas | Timeline | Status |
 |---|---|---:|---|
 | [Networking](Networking/README.md) | OSI/TCP-IP models, IP addressing, subnetting, ports, protocols and packet analysis | Month 1 | 🟡 In progress |
-| Linux | Filesystem, permissions, users/groups, processes and Bash | Week 3 | ⚪ Upcoming |
+| Linux | Filesystem, permissions, users/groups, processes and Bash | Week 3 | 🟡 In progress |
 | Security Fundamentals, Wireshark & Nmap | CIA triad, MITRE ATT&CK, Wireshark, Nmap and OWASP Top 10 | Month 2 | ⚪ Upcoming |
 | SOC, Windows & Sysmon | Event Viewer, Sysmon telemetry, alert triage and SOC investigations | Month 3 | ⚪ Upcoming |
 | SIEM, Log Analysis & Python | Microsoft Sentinel/Splunk, detections, log parsing and automation | Month 4 | ⚪ Upcoming |
@@ -43,8 +43,8 @@ See [Networking progress and assessments](Networking/README.md) and [Day 06 deta
 - [Day 06 — Networking Labs & Common Ports/Protocols](Networking/Day-06-Networking-Labs-and-Ports.md) *(Completed)*
 - [Day 07 — Networking Labs & Weekly Review](Networking/Day-07-Networking-Labs-and-Weekly-Review.md) *(Completed)*
 
-### 2. Linux *(Upcoming — Week 3)*
-- [Day 08 — Linux Fundamentals](Linux/Day-08-Linux-Fundamentals.md) *(In Progress — Linux fundamentals practice)*
+### 2. Linux *(In Progress — Week 3)*
+- [Day 08 — Linux Fundamentals](Linux/Day-08-Linux-Fundamentals.md) *(Incomplete carryover)*
 - [Day 09 — Linux Users, Processes & Services](Linux/Day-09-Linux-Users-Processes-Services.md) *(In Progress)*
 - [Day 10 — Bash, Text Tools & Logs](Linux/Day-10-Bash-Text-Tools-and-Logs.md) *(In Progress)*
 - Filesystem, permissions (`rwx`, `chmod`, `chown`), users/groups, processes and Bash.
