@@ -43,6 +43,7 @@ head
 - [x] Watched NetworkChuck's [Linux for Hackers — EP7: KILL Linux processes!!](https://youtu.be/LfC6pv8VISk) (learner-confirmed on 2026-12-20). Topic: managing and terminating Linux processes.
 - [x] Watched NetworkChuck's [Linux for Hackers — EP8: 2 cool web things to do in Linux](https://youtu.be/HSRghjwTTOQ) (learner-confirmed on 2026-12-20). Topic: web services and `curl`.
 - [x] Watched NetworkChuck's [Linux for Hackers — EP9: you need to HACK faster!!](https://youtu.be/ACM36qtHIEg) (learner-confirmed on 2026-12-20). Topic: Linux terminal productivity techniques.
+- [x] Watched NetworkChuck's [I KILLED my Linux computer!! (to teach you something)](https://youtu.be/ugt3PBeqHIo) (learner-confirmed on 2026-12-20). Practised file and directory operations including `touch`, `echo`, `mkdir`, `mv`, `cp` and `rm`.
 
 ## Completion checklist
 
