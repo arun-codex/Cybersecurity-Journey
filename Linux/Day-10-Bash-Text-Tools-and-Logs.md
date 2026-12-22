@@ -44,12 +44,15 @@ head
 - [x] Watched NetworkChuck's [Linux for Hackers — EP8: 2 cool web things to do in Linux](https://youtu.be/HSRghjwTTOQ) (learner-confirmed on 2026-12-20). Topic: web services and `curl`.
 - [x] Watched NetworkChuck's [Linux for Hackers — EP9: you need to HACK faster!!](https://youtu.be/ACM36qtHIEg) (learner-confirmed on 2026-12-20). Topic: Linux terminal productivity techniques.
 - [x] Watched NetworkChuck's [I KILLED my Linux computer!! (to teach you something)](https://youtu.be/ugt3PBeqHIo) (learner-confirmed on 2026-12-20). Practised file and directory operations including `touch`, `echo`, `mkdir`, `mv`, `cp` and `rm`.
+- [x] Completed a file-management practical in `linux-lab/tools`: copied `a.txt` to `b.txt` with `cp`, renamed it to `c.txt` with `mv`, checked its type with `file`, and safely removed `a.txt` and `c.txt` using `rm -i`.
+- [x] Verified the practical with `ls -l tools` and recorded the commands using `history`.
 
 ## Completion checklist
 
 - [ ] Explain pipes, redirection and exit status.
 - [ ] Practise `grep` and `find`.
 - [ ] Practise `less`, `tail` and `journalctl`.
+- [x] Complete a file-management practical using `cp`, `mv`, `file`, `rm -i` and `ls -l`.
 - [ ] Complete a SOC-style log search exercise.
 - [ ] Complete the Day 10 assessment.
 
