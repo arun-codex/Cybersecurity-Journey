@@ -14,7 +14,7 @@ A 6-month structured, self-paced course to build job-ready **SOC / Blue Team / S
 - **Day 7:** Networking labs and weekly review — completed.
 - **Day 8:** Linux fundamentals — incomplete carryover.
 - **Day 9:** Linux users, processes and services — in progress; users/groups, permissions, services, sockets and assessment remain.
-- **Day 10:** Bash, text tools and logs — in progress; practical log-analysis exercise and assessment remain.
+- **Day 10:** Bash, text tools and logs — in progress. Completed practicals with `grep`, redirection, `wc`, `sort`, `uniq`, `head`, `tail`, `find`, and `find -exec`. SOC-style log assessment remains.
 
 ## Course Progress
 
@@ -29,7 +29,7 @@ A 6-month structured, self-paced course to build job-ready **SOC / Blue Team / S
 
 **Status key:** ✅ Completed · 🟡 In progress · ⚪ Upcoming
 
-See [Networking progress and assessments](Networking/README.md) and [Day 06 detailed notes](Networking/Day-06-Networking-Labs-and-Ports.md).
+See [Networking progress and assessments](Networking/README.md), [Day 06 detailed notes](Networking/Day-06-Networking-Labs-and-Ports.md), and [Day 10 Bash and log notes](Linux/Day-10-Bash-Text-Tools-and-Logs.md).
 
 ## Course Modules
 
@@ -47,6 +47,7 @@ See [Networking progress and assessments](Networking/README.md) and [Day 06 deta
 - [Day 08 — Linux Fundamentals](Linux/Day-08-Linux-Fundamentals.md) *(Incomplete carryover)*
 - [Day 09 — Linux Users, Processes & Services](Linux/Day-09-Linux-Users-Processes-Services.md) *(In Progress)*
 - [Day 10 — Bash, Text Tools & Logs](Linux/Day-10-Bash-Text-Tools-and-Logs.md) *(In Progress)*
+- Completed file-management, filtering, counting, pipelines and file-discovery practicals.
 - Filesystem, permissions (`rwx`, `chmod`, `chown`), users/groups, processes and Bash.
 
 ### 3. Security Fundamentals, Wireshark & Nmap *(Upcoming — Month 2)*
