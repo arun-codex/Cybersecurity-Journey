@@ -3,7 +3,7 @@
 A 6-month structured, self-paced course to build job-ready **SOC / Blue Team / Security Analyst** skills alongside BCA coursework.
 
 - **Career direction:** SOC Analyst / Blue Team
-- **Primary study lane:** Networking, Linux, Windows/Sysmon, Wireshark, Nmap, SIEM, Incident Response and Python for Security.
+- **Primary study lane:** Networking, Linux, Windows/Sysmon, Wireshark, Nmap, SIEM, Incident Response and Python.
 - **Current course checkpoint:** Month 2 — Day 11, Security Fundamentals.
 
 ## Current Progress
@@ -23,7 +23,7 @@ Completed days are recorded in the module history below.
 |---|---|---:|---|
 | [Networking](Networking/README.md) | OSI/TCP-IP models, IP addressing, subnetting, ports, protocols and packet analysis | Month 1 | ✅ Completed |
 | [Linux](Linux/README.md) | Filesystem, permissions, users/groups, processes and Bash | Week 3 | ✅ Completed |
-| Security Fundamentals, Wireshark & Nmap | CIA triad, authentication, MITRE ATT&CK, Wireshark, Nmap and OWASP Top 10 | Month 2 | 🟡 In progress |
+| [Security Fundamentals, Wireshark & Nmap](#security-fundamentals-wireshark--nmap) | CIA triad, authentication, MITRE ATT&CK, Wireshark, Nmap and OWASP Top 10 | **Day 11 / Month 2** | 🟡 In progress |
 | SOC, Windows & Sysmon | Event Viewer, Sysmon telemetry, alert triage and SOC investigations | Month 3 | ⚪ Upcoming |
 | SIEM, Log Analysis & Python | Microsoft Sentinel/Splunk, detections, log parsing and automation | Month 4 | ⚪ Upcoming |
 | Incident Response, Vulnerability Management & Digital Forensics | IR playbooks, CVE/CVSS, artifact analysis and portfolio projects | Months 5–6 | ⚪ Upcoming |
