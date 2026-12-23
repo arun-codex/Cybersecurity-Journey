@@ -37,14 +37,14 @@ Completed days are recorded in the module history below.
 - [Day 02 — Networking Introduction](Networking/Day-02-Networking-Introduction.md)
 - [Day 03 — OSI Model](Networking/Day-03-OSI-Model.md)
 - [Day 04 — TCP/IP Model](Networking/Day-04-TCP-IP-Model.md)
-- [Day 05 — IP Addressing & Subnetting](Networking/Day-05-IP-Addressing-and-Subnetting.md) *(Completed)*
-- [Day 06 — Networking Labs & Common Ports/Protocols](Networking/Day-06-Networking-Labs-and-Ports.md) *(Completed)*
-- [Day 07 — Networking Labs & Weekly Review](Networking/Day-07-Networking-Labs-and-Weekly-Review.md) *(Completed)*
+- [Day 05 — IP Addressing & Subnetting](Networking/Day-05-IP-Addressing-and-Subnetting.md)
+- [Day 06 — Networking Labs & Common Ports/Protocols](Networking/Day-06-Networking-Labs-and-Ports.md)
+- [Day 07 — Networking Labs & Weekly Review](Networking/Day-07-Networking-Labs-and-Weekly-Review.md)
 
 ### 2. [Linux](Linux/README.md) *(Completed)*
-- [Day 08 — Linux Fundamentals](Linux/Day-08-Linux-Fundamentals.md) *(Completed)*
-- [Day 09 — Linux Users, Processes & Services](Linux/Day-09-Linux-Users-Processes-Services.md) *(Completed)*
-- [Day 10 — Bash, Text Tools & Logs](Linux/Day-10-Bash-Text-Tools-and-Logs.md) *(Completed)*
+- [Day 08 — Linux Fundamentals](Linux/Day-08-Linux-Fundamentals.md)
+- [Day 09 — Linux Users, Processes & Services](Linux/Day-09-Linux-Users-Processes-Services.md)
+- [Day 10 — Bash, Text Tools & Logs](Linux/Day-10-Bash-Text-Tools-and-Logs.md)
 - Completed filesystem, file-management, permissions, filtering, pipelines, real-time log monitoring, journal inspection, process, service and socket practicals.
 - Assessments: Day 8 **7/7**, Day 9 **6/6**, Day 10 **6/7**.
 
