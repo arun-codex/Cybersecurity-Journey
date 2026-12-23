@@ -4,7 +4,7 @@ A 6-month structured, self-paced course to build job-ready **SOC / Blue Team / S
 
 - **Career direction:** SOC Analyst / Blue Team
 - **Primary study lane:** Networking, Linux, Windows/Sysmon, Wireshark, Nmap, SIEM, Incident Response and Python for Security.
-- **Current course checkpoint:** Month 1, Week 3 — Day 10 completed; Day 9 carryover remains.
+- **Current course checkpoint:** Month 1, Week 3 — Day 9 and Day 10 completed; Day 8 carryover remains.
 
 ## Current Progress
 
@@ -13,8 +13,8 @@ A 6-month structured, self-paced course to build job-ready **SOC / Blue Team / S
 - **Day 6:** Completed — TryHackMe [Intro to LAN](https://tryhackme.com/room/introtolan), networking videos, ARP/DHCP packet captures and final assessment completed.
 - **Day 7:** Networking labs and weekly review — completed.
 - **Day 8:** Linux fundamentals — incomplete carryover.
-- **Day 9:** Linux users, processes and services — in progress; users/groups, permissions, services, sockets and assessment remain.
-- **Day 10:** Completed — Bash, text tools, log analysis and Day 10 assessment passed with a score of 6/7.
+- **Day 9:** Completed — users, groups, permissions, processes, services, cron logs, listening sockets and assessment passed with a score of 6/6.
+- **Day 10:** Completed — Bash, text tools, log analysis and assessment passed with a score of 6/7.
 
 ## Course Progress
 
@@ -29,7 +29,7 @@ A 6-month structured, self-paced course to build job-ready **SOC / Blue Team / S
 
 **Status key:** ✅ Completed · 🟡 In progress · ⚪ Upcoming
 
-See [Networking progress and assessments](Networking/README.md), [Day 06 detailed notes](Networking/Day-06-Networking-Labs-and-Ports.md), and [Day 10 Bash and log notes](Linux/Day-10-Bash-Text-Tools-and-Logs.md).
+See [Networking progress and assessments](Networking/README.md), [Day 06 detailed notes](Networking/Day-06-Networking-Labs-and-Ports.md), [Day 09 investigation notes](Linux/Day-09-Linux-Users-Processes-Services.md), and [Day 10 Bash and log notes](Linux/Day-10-Bash-Text-Tools-and-Logs.md).
 
 ## Course Modules
 
@@ -45,9 +45,10 @@ See [Networking progress and assessments](Networking/README.md), [Day 06 detaile
 
 ### 2. Linux *(In Progress — Week 3)*
 - [Day 08 — Linux Fundamentals](Linux/Day-08-Linux-Fundamentals.md) *(Incomplete carryover)*
-- [Day 09 — Linux Users, Processes & Services](Linux/Day-09-Linux-Users-Processes-Services.md) *(In Progress)*
+- [Day 09 — Linux Users, Processes & Services](Linux/Day-09-Linux-Users-Processes-Services.md) *(Completed)*
 - [Day 10 — Bash, Text Tools & Logs](Linux/Day-10-Bash-Text-Tools-and-Logs.md) *(Completed)*
-- Completed file-management, filtering, counting, pipelines, real-time log monitoring, journal inspection and file-discovery practicals.
+- Completed file-management, filtering, counting, pipelines, real-time log monitoring, journal inspection, process, service, permission and socket practicals.
+- Remaining Day 8 topics: file operations review, permissions practice, remaining video lessons and final assessment.
 - Filesystem, permissions (`rwx`, `chmod`, `chown`), users/groups, processes and Bash.
 
 ### 3. Security Fundamentals, Wireshark & Nmap *(Upcoming — Month 2)*
