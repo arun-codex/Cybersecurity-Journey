@@ -6,6 +6,33 @@ A 6-month structured, self-paced course to build job-ready **SOC / Blue Team / S
 - **Primary study lane:** Networking, Linux, Windows/Sysmon, Wireshark, Nmap, SIEM, Incident Response and Python.
 - **Current course checkpoint:** Month 2 — Day 11, Security Fundamentals.
 
+## Full-time SOC Analyst L1 — 12-week job-readiness and application plan
+
+**Goal (confirmed 2026-12-23):** Obtain a first full-time entry-level SOC Analyst L1 / Junior SOC Analyst / Blue Team job. Prioritize full-time applications over internships while maintaining current income until a suitable offer is secured. This plan supplements the existing six-month course; it does **not** mark future lessons complete.
+
+**Verified starting point:** Networking and Linux modules completed; Day 8 assessment 7/7, Day 9 6/6, Day 10 6/7. Current documented checkpoint: Day 11 Security Fundamentals in progress. Windows investigations, SIEM and job-readiness assessments remain upcoming.
+
+| Weeks | Planned learning | Required evidence before marking complete |
+|---|---|---|
+| 1–2 | Security fundamentals, authentication/authorization, common attacks, MITRE ATT&CK; networking/Linux revision | Knowledge assessment and attack-to-log mapping notes |
+| 3–4 | Windows Event Viewer, event IDs 4624/4625, Sysmon | Reproducible Windows login investigation with event evidence |
+| 5–6 | One SIEM (Splunk or equivalent), queries, dashboards and detection | Documented suspicious-login searches and interpretation |
+| 7–8 | Alert triage, IOCs, false positives, escalation | Two complete SOC incident reports |
+| 9–10 | Phishing, endpoint and network investigation | Third documented portfolio investigation |
+| 11–12 | Mock interviews, resume, practical assessment and application review | Demonstrated readiness assessment and active application log |
+
+**Job application plan (all targets, none claimed completed):**
+- Weeks 1–2: Build ATS-friendly SOC resume, update LinkedIn, shortlist 20 employers.
+- Weeks 3–6: Target 3–5 eligible full-time junior/fresher applications weekly.
+- Weeks 7–12: Target 5–8 quality applications weekly where realistic; review responses and practice interviews.
+- Check degree-in-progress eligibility, shifts, location/relocation and pay before applying; do not invent experience.
+
+**Suggested sustainable weekly allocation:** 5 hours labs, 3 hours theory, 2 hours applications, 1 hour review; retain BCA and daily English practice and protect sleep.
+
+**Practical readiness gate:** Investigate a simulated sequence of failed SSH logins followed by success; identify evidence, assess alternative explanations, document severity and escalation, and explain findings without copying a solution. Publish three honest portfolio investigations with objective, environment, method, evidence, findings, limitations and recommendations.
+
+**Tracking rule:** Planned tasks are not completed tasks. Record actual application dates, employer, role, status and results only after the action occurs. No guarantee of employment by week 12.
+
 ## Current Progress
 
 Only the active work is listed here:
