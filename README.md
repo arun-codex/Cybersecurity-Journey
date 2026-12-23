@@ -4,37 +4,35 @@ A 6-month structured, self-paced course to build job-ready **SOC / Blue Team / S
 
 - **Career direction:** SOC Analyst / Blue Team
 - **Primary study lane:** Networking, Linux, Windows/Sysmon, Wireshark, Nmap, SIEM, Incident Response and Python for Security.
-- **Current course checkpoint:** Month 1, Week 3 — Linux Days 8, 9 and 10 completed.
+- **Current course checkpoint:** Month 2 — Day 11, Security Fundamentals.
 
 ## Current Progress
 
-- **Days 1–4:** Completed.
-- **Day 5:** Completed — 9 of 9 NetworkChuck subnetting playlist episodes confirmed watched.
-- **Day 6:** Completed — TryHackMe [Intro to LAN](https://tryhackme.com/room/introtolan), networking videos, ARP/DHCP packet captures and final assessment completed.
-- **Day 7:** Networking labs and weekly review — completed.
-- **Day 8:** Completed — Linux fundamentals, filesystem navigation, file operations, permissions and assessment passed with a score of 7/7.
-- **Day 9:** Completed — users, groups, permissions, processes, services, cron logs, listening sockets and assessment passed with a score of 6/6.
-- **Day 10:** Completed — Bash, text tools, log analysis and assessment passed with a score of 6/7.
+Only the active work is listed here:
+
+- **Day 11 — Security Fundamentals:** In progress
+  - CIA Triad video completed
+  - CIA practical started: confidentiality, integrity and availability
+  - Next: authentication, authorization, common attack concepts and MITRE ATT&CK basics
+
+Completed days are recorded in the module history below.
 
 ## Course Progress
 
 | Module | Focus areas | Timeline | Status |
 |---|---|---:|---|
-| [Networking](Networking/README.md) | OSI/TCP-IP models, IP addressing, subnetting, ports, protocols and packet analysis | Month 1 | 🟡 In progress |
+| [Networking](Networking/README.md) | OSI/TCP-IP models, IP addressing, subnetting, ports, protocols and packet analysis | Month 1 | ✅ Completed |
 | [Linux](Linux/README.md) | Filesystem, permissions, users/groups, processes and Bash | Week 3 | ✅ Completed |
-| Security Fundamentals, Wireshark & Nmap | CIA triad, MITRE ATT&CK, Wireshark, Nmap and OWASP Top 10 | Month 2 | 🟡 Next |
+| Security Fundamentals, Wireshark & Nmap | CIA triad, authentication, MITRE ATT&CK, Wireshark, Nmap and OWASP Top 10 | Month 2 | 🟡 In progress |
 | SOC, Windows & Sysmon | Event Viewer, Sysmon telemetry, alert triage and SOC investigations | Month 3 | ⚪ Upcoming |
 | SIEM, Log Analysis & Python | Microsoft Sentinel/Splunk, detections, log parsing and automation | Month 4 | ⚪ Upcoming |
 | Incident Response, Vulnerability Management & Digital Forensics | IR playbooks, CVE/CVSS, artifact analysis and portfolio projects | Months 5–6 | ⚪ Upcoming |
 
-**Status key:** ✅ Completed · 🟡 In progress/next · ⚪ Upcoming
+**Status key:** ✅ Completed · 🟡 In progress · ⚪ Upcoming
 
-See [Networking progress and assessments](Networking/README.md), [Linux module](Linux/README.md), [Day 08 Linux fundamentals](Linux/Day-08-Linux-Fundamentals.md), [Day 09 investigation notes](Linux/Day-09-Linux-Users-Processes-Services.md), and [Day 10 Bash and log notes](Linux/Day-10-Bash-Text-Tools-and-Logs.md).
+## Completed Module History
 
-## Course Modules
-
-### 1. [Networking](Networking/README.md) *(In Progress)*
-- [Week 1 Video Log](Networking/week-1-video-log.md)
+### 1. [Networking](Networking/README.md) *(Completed)*
 - [Day 01 — Environment Setup](Networking/Day-01-Environment-Setup.md)
 - [Day 02 — Networking Introduction](Networking/Day-02-Networking-Introduction.md)
 - [Day 03 — OSI Model](Networking/Day-03-OSI-Model.md)
@@ -47,9 +45,10 @@ See [Networking progress and assessments](Networking/README.md), [Linux module](
 - [Day 08 — Linux Fundamentals](Linux/Day-08-Linux-Fundamentals.md) *(Completed)*
 - [Day 09 — Linux Users, Processes & Services](Linux/Day-09-Linux-Users-Processes-Services.md) *(Completed)*
 - [Day 10 — Bash, Text Tools & Logs](Linux/Day-10-Bash-Text-Tools-and-Logs.md) *(Completed)*
-- Completed filesystem, file-management, permissions, filtering, counting, pipelines, real-time log monitoring, journal inspection, process, service and socket practicals.
+- Completed filesystem, file-management, permissions, filtering, pipelines, real-time log monitoring, journal inspection, process, service and socket practicals.
+- Assessments: Day 8 **7/7**, Day 9 **6/6**, Day 10 **6/7**.
 
-### 3. Security Fundamentals, Wireshark & Nmap *(Next — Month 2)*
+### 3. Security Fundamentals, Wireshark & Nmap *(In Progress — Day 11)*
 - CIA triad, authentication, authorization, MITRE ATT&CK, Wireshark, Nmap and OWASP Top 10.
 
 ### 4. SOC, Windows & Sysmon *(Upcoming — Month 3)*
