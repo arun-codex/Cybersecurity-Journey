@@ -28,10 +28,10 @@
 - [x] Analysed a simulated brute-force log with `grep` and created `brute-force-report.txt`.
 - [x] Analysed a simulated phishing message and created `phishing-report.txt`.
 - [x] Explained privilege escalation and persistence through cron jobs.
+- [x] Created a MITRE ATT&CK mapping for brute force, phishing, cron and sudo abuse.
 
 ## Next tasks
 
 - Review MFA and least privilege.
 - Complete the Day 11 assessment.
-- Map practical examples to MITRE ATT&CK techniques.
-- Begin Wireshark fundamentals after Day 11 completion.
+- [Begin the Wireshark module and required video path](Wireshark-Module.md).
