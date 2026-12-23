@@ -21,15 +21,15 @@ A 6-month structured, self-paced course to build job-ready **SOC / Blue Team / S
 | Module | Focus areas | Timeline | Status |
 |---|---|---:|---|
 | [Networking](Networking/README.md) | OSI/TCP-IP models, IP addressing, subnetting, ports, protocols and packet analysis | Month 1 | 🟡 In progress |
-| Linux | Filesystem, permissions, users/groups, processes and Bash | Week 3 | 🟡 In progress |
-| Security Fundamentals, Wireshark & Nmap | CIA triad, MITRE ATT&CK, Wireshark, Nmap and OWASP Top 10 | Month 2 | ⚪ Upcoming |
+| [Linux](Linux/README.md) | Filesystem, permissions, users/groups, processes and Bash | Week 3 | ✅ Completed |
+| Security Fundamentals, Wireshark & Nmap | CIA triad, MITRE ATT&CK, Wireshark, Nmap and OWASP Top 10 | Month 2 | 🟡 Next |
 | SOC, Windows & Sysmon | Event Viewer, Sysmon telemetry, alert triage and SOC investigations | Month 3 | ⚪ Upcoming |
 | SIEM, Log Analysis & Python | Microsoft Sentinel/Splunk, detections, log parsing and automation | Month 4 | ⚪ Upcoming |
 | Incident Response, Vulnerability Management & Digital Forensics | IR playbooks, CVE/CVSS, artifact analysis and portfolio projects | Months 5–6 | ⚪ Upcoming |
 
-**Status key:** ✅ Completed · 🟡 In progress · ⚪ Upcoming
+**Status key:** ✅ Completed · 🟡 In progress/next · ⚪ Upcoming
 
-See [Networking progress and assessments](Networking/README.md), [Day 06 detailed notes](Networking/Day-06-Networking-Labs-and-Ports.md), [Day 08 Linux fundamentals](Linux/Day-08-Linux-Fundamentals.md), [Day 09 investigation notes](Linux/Day-09-Linux-Users-Processes-Services.md), and [Day 10 Bash and log notes](Linux/Day-10-Bash-Text-Tools-and-Logs.md).
+See [Networking progress and assessments](Networking/README.md), [Linux module](Linux/README.md), [Day 08 Linux fundamentals](Linux/Day-08-Linux-Fundamentals.md), [Day 09 investigation notes](Linux/Day-09-Linux-Users-Processes-Services.md), and [Day 10 Bash and log notes](Linux/Day-10-Bash-Text-Tools-and-Logs.md).
 
 ## Course Modules
 
@@ -43,15 +43,14 @@ See [Networking progress and assessments](Networking/README.md), [Day 06 detaile
 - [Day 06 — Networking Labs & Common Ports/Protocols](Networking/Day-06-Networking-Labs-and-Ports.md) *(Completed)*
 - [Day 07 — Networking Labs & Weekly Review](Networking/Day-07-Networking-Labs-and-Weekly-Review.md) *(Completed)*
 
-### 2. Linux *(In Progress — Week 3)*
+### 2. [Linux](Linux/README.md) *(Completed)*
 - [Day 08 — Linux Fundamentals](Linux/Day-08-Linux-Fundamentals.md) *(Completed)*
 - [Day 09 — Linux Users, Processes & Services](Linux/Day-09-Linux-Users-Processes-Services.md) *(Completed)*
 - [Day 10 — Bash, Text Tools & Logs](Linux/Day-10-Bash-Text-Tools-and-Logs.md) *(Completed)*
 - Completed filesystem, file-management, permissions, filtering, counting, pipelines, real-time log monitoring, journal inspection, process, service and socket practicals.
-- Next Linux work: begin the next planned module after final repository verification.
 
-### 3. Security Fundamentals, Wireshark & Nmap *(Upcoming — Month 2)*
-- CIA triad, MITRE ATT&CK, Wireshark packet analysis, Nmap and OWASP Top 10.
+### 3. Security Fundamentals, Wireshark & Nmap *(Next — Month 2)*
+- CIA triad, authentication, authorization, MITRE ATT&CK, Wireshark, Nmap and OWASP Top 10.
 
 ### 4. SOC, Windows & Sysmon *(Upcoming — Month 3)*
 - Event Viewer, Sysmon telemetry, alert triage and first SOC investigation.
@@ -72,7 +71,7 @@ Use the [Cybersecurity Learning Method](Learning/Cybersecurity-Learning-Method.m
 
 ## Learning rule
 
-Study → practise → document evidence → review mistakes → commit. Progress is marked complete only when supported by confirmed work; planned lessons and unverified practical results remain pending.
+Study → practise → document evidence → review mistakes → commit.
 
 ## Daily Notes & Labs
 
