@@ -1,0 +1,27 @@
+# Security Fundamentals, Wireshark & Nmap
+
+This module builds the network-security foundation required for an entry-level SOC Analyst role.
+
+## Active learning path
+
+- [Day 11 — Security Fundamentals](Day-11-Security-Fundamentals.md) — 🟡 In progress
+- [Wireshark Module — SOC Analyst Learning Path](Wireshark-Module.md) — next
+- [Nmap Module — Network Scanning Fundamentals](Nmap-Module.md) — after Wireshark
+
+## Topics
+
+- CIA Triad
+- Authentication and authorization
+- Least privilege and MFA
+- Phishing, brute force, malware, privilege escalation and persistence
+- MITRE ATT&CK basics
+- Wireshark packet capture and analysis
+- Nmap host and service discovery
+- SOC investigation reports
+
+## Recommended order
+
+1. Complete Day 11 Security Fundamentals.
+2. Complete the [Wireshark module](Wireshark-Module.md).
+3. Complete the [Nmap module](Nmap-Module.md).
+4. Complete the module assessment and document evidence.
