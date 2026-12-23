@@ -7,28 +7,28 @@
 
 [Wireshark Complete Training Playlist](https://www.youtube.com/playlist?list=PL_o0Qzu-8MKhg6co37kssx6lRdQ4o1YpX)
 
-The playlist contains many advanced network-engineering videos. Watch the selected videos below; do not try to complete all 70 videos now.
+The playlist contains 70 videos. Watch the selected videos below; do not try to complete all 70 videos now.
 
 ## Required video path
 
-Each link opens the correct video position inside the playlist.
+These are **direct links to the individual videos** from the playlist.
 
 ### Foundation
 
-- [ ] [Video 1 — Wireshark Tutorial for Beginners: Capture Network Traffic](https://www.youtube.com/playlist?list=PL_o0Qzu-8MKhg6co37kssx6lRdQ4o1YpX&index=1) — 52:36
-- [ ] [Video 2 — Wireshark Tutorial for Beginners: Part 2](https://www.youtube.com/playlist?list=PL_o0Qzu-8MKhg6co37kssx6lRdQ4o1YpX&index=2) — 50:44
-- [ ] [Video 27 — Wireshark Tutorial for Beginners: Live Demo](https://www.youtube.com/playlist?list=PL_o0Qzu-8MKhg6co37kssx6lRdQ4o1YpX&index=27) — 57:47
-- [ ] [Video 28 — Wireshark Basic to Advanced: Part 1](https://www.youtube.com/playlist?list=PL_o0Qzu-8MKhg6co37kssx6lRdQ4o1YpX&index=28) — 24:46
-- [ ] [Video 29 — Wireshark Basic to Advanced: Part 2](https://www.youtube.com/playlist?list=PL_o0Qzu-8MKhg6co37kssx6lRdQ4o1YpX&index=29) — 28:02
-- [ ] [Video 33 — Wireshark Basic to Advanced: Part 3](https://www.youtube.com/playlist?list=PL_o0Qzu-8MKhg6co37kssx6lRdQ4o1YpX&index=33) — 24:03
+- [ ] [Video 1 — Wireshark Tutorial for Beginners: Capture Network Traffic](https://www.youtube.com/watch?v=byL8VMEMC0M) — 52:36
+- [ ] [Video 2 — Wireshark Tutorial for Beginners: Part 2](https://www.youtube.com/watch?v=lSLA7IUuja0) — 50:44
+- [ ] [Video 27 — Wireshark Tutorial for Beginners With Live Demo](https://www.youtube.com/watch?v=8I3bazzp3Xw) — 57:47
+- [ ] [Video 28 — Wireshark Basic to Advanced: Part 1](https://www.youtube.com/watch?v=JmsojC66XhM) — 24:46
+- [ ] [Video 29 — Wireshark Basic to Advanced: Part 2](https://www.youtube.com/watch?v=RS8mcsb2Qu0) — 28:02
+- [ ] [Video 33 — Wireshark Basic to Advanced: Part 3](https://www.youtube.com/watch?v=ZVhhbniZpQk) — 24:03
 
 ### SOC packet analysis
 
-- [ ] [Video 36 — TCP and UDP Protocol Analysis Using Wireshark](https://www.youtube.com/playlist?list=PL_o0Qzu-8MKhg6co37kssx6lRdQ4o1YpX&index=36) — 45:07
-- [ ] [Video 37 — TCP and UDP Protocol Analysis: Day 4 Part 2](https://www.youtube.com/playlist?list=PL_o0Qzu-8MKhg6co37kssx6lRdQ4o1YpX&index=37) — 1:04:25
-- [ ] [Video 48 — Traceroute and ICMP Analysis: Part 1](https://www.youtube.com/playlist?list=PL_o0Qzu-8MKhg6co37kssx6lRdQ4o1YpX&index=48) — 36:30
-- [ ] [Video 49 — Traceroute and ICMP Analysis: Part 2](https://www.youtube.com/playlist?list=PL_o0Qzu-8MKhg6co37kssx6lRdQ4o1YpX&index=49) — 35:55
-- [ ] [Video 69 — Wireshark Beginners to Advanced Training (2026)](https://www.youtube.com/playlist?list=PL_o0Qzu-8MKhg6co37kssx6lRdQ4o1YpX&index=69) — 1:07:31
+- [ ] [Video 37 — TCP and UDP Protocol Analysis Using Wireshark](https://www.youtube.com/watch?v=EYjnCWLGqEI) — 45:07
+- [ ] [Video 38 — TCP and UDP Protocol Analysis: Day 4 Part 2](https://www.youtube.com/watch?v=onCdv2_EDS0) — 1:04:25
+- [ ] [Video 49 — Traceroute and ICMP Analysis: Part 1](https://www.youtube.com/watch?v=1QOn2-k39iU) — 36:30
+- [ ] [Video 50 — Traceroute and ICMP Analysis: Part 2](https://www.youtube.com/watch?v=s8N_j9usvEM) — 35:55
+- [ ] [Video 70 — Wireshark Beginners to Advanced Training (2026)](https://www.youtube.com/watch?v=Y2tJWy_s72Q) — 1:07:31
 
 ## Required practical skills
 
@@ -41,23 +41,21 @@ Each link opens the correct video position inside the playlist.
 - [ ] Use display filters.
 - [ ] Follow a TCP stream.
 - [ ] Identify suspicious traffic and write a SOC conclusion.
-- [ ] Save a `.pcapng` file as evidence.
+- [ ] Save a pcapng file as evidence.
 
 ## Filters to practise
 
-```text
-dns
-tcp
-udp
-http
-icmp
-arp
-ip.addr == YOUR_IP
-tcp.port == 443
-tcp.flags.syn == 1
-tcp.flags.reset == 1
-dns.qry.name
-```
+    dns
+    tcp
+    udp
+    http
+    icmp
+    arp
+    ip.addr == YOUR_IP
+    tcp.port == 443
+    tcp.flags.syn == 1
+    tcp.flags.reset == 1
+    dns.qry.name
 
 ## Completion standard
 
