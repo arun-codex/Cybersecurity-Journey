@@ -15,6 +15,9 @@
 ## Confirmed learning
 
 - [x] Watched the [CIA Triad video](https://www.youtube.com/watch?v=SBcDGb9l6yo) (learner-confirmed on 2026-12-23).
+- [x] Watched the [Authentication and Authorization concepts video](https://www.youtube.com/watch?v=AhaZtj5P2a8) (learner-confirmed on 2026-12-23).
+- [x] Watched the [Common Attack Concepts video](https://www.youtube.com/watch?v=4lAbGpTDZ18) (learner-confirmed on 2026-12-23).
+- [x] Watched the [MITRE ATT&CK Basics video](https://youtu.be/T8IyN-wdkoI) (learner-confirmed on 2026-12-23).
 - [x] Reviewed the three security objectives:
   - **Confidentiality:** only authorized people can access information.
   - **Integrity:** information remains accurate and is not changed without authorization.
@@ -22,10 +25,13 @@
 - [x] Practised confidentiality with `chmod 600`.
 - [x] Practised integrity verification with `sha256sum`.
 - [x] Practised availability checks with `df -h` and `uptime`.
+- [x] Analysed a simulated brute-force log with `grep` and created `brute-force-report.txt`.
+- [x] Analysed a simulated phishing message and created `phishing-report.txt`.
+- [x] Explained privilege escalation and persistence through cron jobs.
 
 ## Next tasks
 
-- Study authentication versus authorization.
-- Review least privilege and MFA.
-- Learn phishing, brute force, malware, privilege escalation and persistence.
+- Review MFA and least privilege.
+- Complete the Day 11 assessment.
 - Map practical examples to MITRE ATT&CK techniques.
+- Begin Wireshark fundamentals after Day 11 completion.
