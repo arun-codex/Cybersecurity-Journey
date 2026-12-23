@@ -1,7 +1,8 @@
 # Day 09 — Linux Users, Processes & Services
 
-**Status:** In progress
+**Status:** Completed
 **Date started:** 2026-12-15
+**Date completed:** 2026-12-23
 **Track:** SOC / Blue Team
 
 ## Objectives
@@ -12,7 +13,7 @@
 - Inspect services, logs and listening sockets.
 - Connect these commands to SOC investigation tasks.
 
-## Commands to practise
+## Commands practised
 
 ```bash
 whoami
@@ -21,26 +22,24 @@ groups
 getent passwd
 ps aux
 pgrep -a process-name
-top
 systemctl status service-name
 journalctl -u service-name
 ss -tulpn
+chmod
 ```
-
-## Practical exercises
-
-- Inspect the current user and group memberships.
-- Find a process, identify its owner and observe its PID.
-- Check a safe system service and read recent journal entries.
-- Identify listening TCP/UDP sockets with `ss`.
-- Explain how a SOC analyst could use process, service and socket evidence.
 
 ## Confirmed learning
 
-- [x] Watched NetworkChuck's [Linux for Hackers — EP3: HELP for when you suck at Linux](https://youtu.be/Y17KTiJLcyQ) (learner-confirmed on 2026-12-15). Topics included terminal help, `ps`, `man`, `-h` and `apropos`.
-- [x] Watched NetworkChuck's [Linux for Hackers — EP4: sudo = POWER!!](https://youtu.be/jwnvKOjmtEA) (learner-confirmed on 2026-12-15). Topic: managing Linux users and privileged commands.
-- [x] Practised Linux system inspection on 2026-12-16: used `ps`, `pwd`, `id`, `hostname`, `uname -a`, `ip`, `ifconfig` and `netstat` to inspect processes, identity, kernel, interfaces and active connections.
-- [x] Practised process filtering on 2026-12-18 with `ps`, `ps -aux` and `ps -aux | grep sublime`; the result showed no Sublime process, only the `grep` search command.
+- [x] Watched NetworkChuck's [Linux for Hackers — EP3: HELP for when you suck at Linux](https://youtu.be/Y17KTiJLcyQ) (learner-confirmed on 2026-12-15).
+- [x] Watched NetworkChuck's [Linux for Hackers — EP4: sudo = POWER!!](https://youtu.be/jwnvKOjmtEA) (learner-confirmed on 2026-12-15).
+- [x] Practised Linux system inspection using `ps`, `pwd`, `id`, `hostname`, `uname -a`, `ip`, `ifconfig` and `netstat`.
+- [x] Inspected the current user and group memberships with `whoami`, `id` and `groups`.
+- [x] Inspected account records with `getent passwd` and identified the user shell and home directory.
+- [x] Practised permissions with `chmod 640`, `chmod 777` and `chmod 770`, then restored the test file to safer `640` permissions.
+- [x] Inspected processes and process owners with `ps aux`, `pgrep -a zsh` and `ps -o pid,ppid,user,stat,cmd`.
+- [x] Inspected the `cron` service and recent logs with `systemctl status cron` and `journalctl -u cron`.
+- [x] Inspected listening TCP/UDP sockets with `ss -tulpn`.
+- [x] Completed the Day 9 assessment with a score of **6/6**.
 
 ### Practical corrections
 
@@ -50,12 +49,12 @@ ss -tulpn
 
 ## Completion checklist
 
-- [ ] Explain users, groups and `/etc/passwd`.
-- [ ] Explain ownership and permission effects.
-- [ ] Inspect processes and process owners.
-- [ ] Inspect services and journal logs.
-- [ ] Inspect listening sockets.
-- [ ] Complete the Day 9 assessment.
+- [x] Explain users, groups and `/etc/passwd`.
+- [x] Explain ownership and permission effects.
+- [x] Inspect processes and process owners.
+- [x] Inspect services and journal logs.
+- [x] Inspect listening sockets.
+- [x] Complete the Day 9 assessment.
 
 ## Day 8 carryover
 
