@@ -1,0 +1,11 @@
+Event: Repeated failed logins
+Technique: T1110 - Brute Force
+
+Event: Suspicious phishing message
+Technique: T1566 - Phishing
+
+Event: Malicious scheduled task
+Technique: T1053.003 - Cron
+
+Event: Unauthorized root access
+Technique: T1548.003 - Sudo and Sudo Caching

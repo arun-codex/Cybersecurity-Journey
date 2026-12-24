@@ -1,0 +1,4 @@
+Incident: Repeated login failures
+Failed attempts: 4
+Successful logins: 1
+Assessment: Possible brute-force activity

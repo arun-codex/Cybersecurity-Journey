@@ -1,0 +1,3 @@
+user=arun
+role=student
+status=active

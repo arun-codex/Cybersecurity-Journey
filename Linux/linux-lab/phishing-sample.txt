@@ -1,0 +1,5 @@
+From: security-alert@example.com
+Subject: Urgent account verification required
+Message: Your account will be closed today. Click the link and enter your password and OTP.
+Link: http://fake-login.example
+Attachment: invoice.exe

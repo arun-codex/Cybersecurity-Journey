@@ -1,0 +1,4 @@
+Alert type: Suspected phishing
+Indicators: urgency, account threat, password request, OTP request, suspicious link, executable attachment
+Risk: Credential theft or malware delivery
+Recommended action: Do not click, do not reply, report the message
