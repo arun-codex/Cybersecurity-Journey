@@ -4,36 +4,21 @@ A 6-month structured, self-paced course to build job-ready **SOC / Blue Team / S
 
 - **Career direction:** SOC Analyst / Blue Team
 - **Primary study lane:** Networking, Linux, Windows/Sysmon, Wireshark, Nmap, SIEM, Incident Response and Python.
-- **Current course checkpoint:** Month 2 — Day 11, Security Fundamentals.
+- **Current course checkpoint:** Month 2 — Day 12, Wireshark fundamentals.
 
 ## Full-time SOC Analyst L1 — 12-week job-readiness and application plan
 
-**Goal (confirmed 2026-12-23):** Obtain a first full-time entry-level SOC Analyst L1 / Junior SOC Analyst / Blue Team job. Prioritize full-time applications over internships while maintaining current income until a suitable offer is secured.
+**Goal:** Obtain a first full-time entry-level SOC Analyst L1 / Junior SOC Analyst / Blue Team job.
 
-**Verified starting point:** Networking and Linux modules completed; Day 8 assessment 7/7, Day 9 6/6, Day 10 6/7. Current documented checkpoint: Day 11 Security Fundamentals in progress. Windows investigations, SIEM and job-readiness assessments remain upcoming.
-
-| Weeks | Planned learning | Required evidence before marking complete |
-|---|---|---|
-| 1–2 | Security fundamentals, authentication/authorization, common attacks, MITRE ATT&CK; networking/Linux revision | Knowledge assessment and attack-to-log mapping notes |
-| 3–4 | Windows Event Viewer, event IDs 4624/4625, Sysmon | Reproducible Windows login investigation with event evidence |
-| 5–6 | One SIEM, queries, dashboards and detection | Documented suspicious-login searches and interpretation |
-| 7–8 | Alert triage, IOCs, false positives, escalation | Two complete SOC incident reports |
-| 9–10 | Phishing, endpoint and network investigation | Third documented portfolio investigation |
-| 11–12 | Mock interviews, resume, practical assessment and application review | Demonstrated readiness assessment and active application log |
-
-**Job application plan:** Build an ATS-friendly SOC resume, update LinkedIn, shortlist employers, and apply only to eligible roles without inventing experience.
-
-**Tracking rule:** Planned tasks are not completed tasks. Record actual evidence and application results only after they occur.
+**Verified starting point:** Networking and Linux completed; Day 8 7/7, Day 9 6/6, Day 10 6/7, Day 11 Security Fundamentals 7/7. Current checkpoint: Day 12 Wireshark fundamentals.
 
 ## Current Progress
 
 Only the active work is listed here:
 
-- **Day 11 — Security Fundamentals:** In progress
-  - CIA Triad, authentication, authorization, common attacks and MITRE ATT&CK
-  - [Day 11 study notes](Security/Day-11-Security-Fundamentals.md)
-  - [Security module index](Security/README.md)
-  - Next: complete the Wireshark module, then the Nmap module
+- **Day 12 — Wireshark Fundamentals:** In progress
+  - [Wireshark module and direct video path](Security/Wireshark-Module.md)
+  - Next: packet capture, display filters, TCP analysis and SOC investigation report
 
 Completed days are recorded in the module history below.
 
@@ -43,7 +28,7 @@ Completed days are recorded in the module history below.
 |---|---|---:|---|
 | [Networking](Networking/README.md) | OSI/TCP-IP models, IP addressing, subnetting, ports, protocols and packet analysis | Month 1 | ✅ Completed |
 | [Linux](Linux/README.md) | Filesystem, permissions, users/groups, processes and Bash | Week 3 | ✅ Completed |
-| [Security Fundamentals, Wireshark & Nmap](Security/README.md) | CIA triad, authentication, MITRE ATT&CK, Wireshark, Nmap and OWASP Top 10 | **Day 11 / Month 2** | 🟡 In progress |
+| [Security Fundamentals, Wireshark & Nmap](Security/README.md) | CIA triad, authentication, MITRE ATT&CK, Wireshark, Nmap and OWASP Top 10 | **Day 12 / Month 2** | 🟡 In progress |
 | SOC, Windows & Sysmon | Event Viewer, Sysmon telemetry, alert triage and SOC investigations | Month 3 | ⚪ Upcoming |
 | SIEM, Log Analysis & Python | Microsoft Sentinel/Splunk, detections, log parsing and automation | Month 4 | ⚪ Upcoming |
 | Incident Response, Vulnerability Management & Digital Forensics | IR playbooks, CVE/CVSS, artifact analysis and portfolio projects | Months 5–6 | ⚪ Upcoming |
@@ -65,13 +50,13 @@ Completed days are recorded in the module history below.
 - [Day 08 — Linux Fundamentals](Linux/Day-08-Linux-Fundamentals.md)
 - [Day 09 — Linux Users, Processes & Services](Linux/Day-09-Linux-Users-Processes-Services.md)
 - [Day 10 — Bash, Text Tools & Logs](Linux/Day-10-Bash-Text-Tools-and-Logs.md)
-- Completed filesystem, file-management, permissions, filtering, pipelines, real-time log monitoring, journal inspection, process, service and socket practicals.
+- Completed filesystem, permissions, log analysis, process, service and socket practicals.
 - Assessments: Day 8 **7/7**, Day 9 **6/6**, Day 10 **6/7**.
 
-### 3. [Security Fundamentals, Wireshark & Nmap](Security/README.md) *(In Progress — Day 11)*
-- [Day 11 — Security Fundamentals](Security/Day-11-Security-Fundamentals.md)
-- [Wireshark Module](Security/Wireshark-Module.md)
-- [Nmap Module](Security/Nmap-Module.md)
+### 3. Security Fundamentals, Wireshark & Nmap *(In Progress — Day 12)*
+- [Day 11 — Security Fundamentals](Security/Day-11-Security-Fundamentals.md) — ✅ Completed, 7/7
+- [Wireshark Module](Security/Wireshark-Module.md) — 🟡 In progress
+- [Nmap Module](Security/Nmap-Module.md) — upcoming
 
 ### 4. SOC, Windows & Sysmon *(Upcoming — Month 3)*
 - Event Viewer, Sysmon telemetry, alert triage and first SOC investigation.
