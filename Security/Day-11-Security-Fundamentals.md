@@ -1,37 +1,32 @@
 # Day 11 — Security Fundamentals
 
-**Status:** In progress
-**Date:** 2026-12-23
+**Status:** Completed
+**Date started:** 2026-12-23
+**Date completed:** 2026-12-24
 **Track:** SOC / Blue Team
 
-## Focus
+## Completed topics
 
 - CIA Triad
 - Authentication and authorization
-- Least privilege
-- Common attack concepts
-- MITRE ATT&CK basics
+- Least privilege and MFA concepts
+- Phishing, brute force, privilege escalation and persistence
+- MITRE ATT&CK basics and technique mapping
 
 ## Confirmed learning
 
-- [x] Watched the [CIA Triad video](https://www.youtube.com/watch?v=SBcDGb9l6yo) (learner-confirmed on 2026-12-23).
-- [x] Watched the [Authentication and Authorization concepts video](https://www.youtube.com/watch?v=AhaZtj5P2a8) (learner-confirmed on 2026-12-23).
-- [x] Watched the [Common Attack Concepts video](https://www.youtube.com/watch?v=4lAbGpTDZ18) (learner-confirmed on 2026-12-23).
-- [x] Watched the [MITRE ATT&CK Basics video](https://youtu.be/T8IyN-wdkoI) (learner-confirmed on 2026-12-23).
-- [x] Reviewed the three security objectives:
-  - **Confidentiality:** only authorized people can access information.
-  - **Integrity:** information remains accurate and is not changed without authorization.
-  - **Availability:** systems and data remain accessible when needed.
+- [x] Watched the [CIA Triad video](https://www.youtube.com/watch?v=SBcDGb9l6yo).
+- [x] Watched the [Authentication and Authorization concepts video](https://www.youtube.com/watch?v=AhaZtj5P2a8).
+- [x] Watched the [Common Attack Concepts video](https://www.youtube.com/watch?v=4lAbGpTDZ18).
+- [x] Watched the [MITRE ATT&CK Basics video](https://youtu.be/T8IyN-wdkoI).
 - [x] Practised confidentiality with `chmod 600`.
 - [x] Practised integrity verification with `sha256sum`.
 - [x] Practised availability checks with `df -h` and `uptime`.
-- [x] Analysed a simulated brute-force log with `grep` and created `brute-force-report.txt`.
-- [x] Analysed a simulated phishing message and created `phishing-report.txt`.
-- [x] Explained privilege escalation and persistence through cron jobs.
-- [x] Created a MITRE ATT&CK mapping for brute force, phishing, cron and sudo abuse.
+- [x] Analysed simulated brute-force and phishing evidence.
+- [x] Created MITRE mappings for brute force, phishing, cron and sudo abuse.
+- [x] Passed the Day 11 assessment with a score of **7/7**.
 
-## Next tasks
+## Next module
 
-- Review MFA and least privilege.
-- Complete the Day 11 assessment.
-- [Begin the Wireshark module and required video path](Wireshark-Module.md).
+- [Wireshark Module — SOC Analyst Learning Path](Wireshark-Module.md)
+- [Nmap Module — Network Scanning Fundamentals](Nmap-Module.md)
