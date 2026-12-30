@@ -5,7 +5,8 @@ This module builds the network-security foundation required for an entry-level S
 ## Active learning path
 
 - [Day 11 — Security Fundamentals](Day-11-Security-Fundamentals.md) — ✅ Completed
-- [Wireshark Module — SOC Analyst Learning Path](Wireshark-Module.md) — 🟡 In progress — Videos 1 and 2 completed
+- [Wireshark Module — SOC Analyst Learning Path](Wireshark-Module.md) — 🟡 In progress — Videos 1 and 2 watched
+  - [Lab 1 — ICMPv6](../Lab/Wireshark/Lab-01-ICMP/README.md) · [Lab 2 — DNS](../Lab/Wireshark/Lab-02-DNS/README.md)
 - [Nmap Module — Network Scanning Fundamentals](Nmap-Module.md) — upcoming
 
 ## Topics

@@ -18,7 +18,7 @@ Only the active work is listed here:
 
 - **Day 12 — Wireshark Fundamentals:** In progress
   - [Wireshark module and direct video path](Security/Wireshark-Module.md)
-  - Next: packet capture, display filters, TCP analysis and SOC investigation report
+  - Next practical — TCP three-way handshake
 
 Completed days are recorded in the module history below.
 
@@ -80,6 +80,8 @@ Use the [Cybersecurity Learning Method](Learning/Cybersecurity-Learning-Method.m
 Study → practise → document evidence → review mistakes → commit.
 
 ## Daily Notes & Labs
+
+- 2026-12-31 — Wireshark · [Lab 1 — ICMPv6 ping](Lab/Wireshark/Lab-01-ICMP/README.md) · [Lab 2 — DNS investigation](Lab/Wireshark/Lab-02-DNS/README.md)
 
 - [2026-12-12 — Linux Auth Log Triage: SSH Brute-Force & Sudo Abuse](Lab/2026-12-12-Linux-Auth-Log-Brute-Force-Triage.md)
 - [2026-12-10 — DNS Tunneling & Exfiltration Detection](Lab/2026-12-10-DNS-Tunneling-and-Exfiltration-Detection.md)

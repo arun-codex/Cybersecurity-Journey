@@ -30,18 +30,29 @@ These are **direct links to the individual videos** from the playlist.
 - [ ] [Video 50 — Traceroute and ICMP Analysis: Part 2](https://www.youtube.com/watch?v=s8N_j9usvEM) — 35:55
 - [ ] [Video 70 — Wireshark Beginners to Advanced Training (2026)](https://www.youtube.com/watch?v=Y2tJWy_s72Q) — 1:07:31
 
+## Day 12 labs
+
+Open the notes for the investigation steps, results and corrections. The captures are sanitized extracts from one session. Each file starts at frame 1.
+
+| Lab | Notes | Capture |
+|---|---|---|
+| 1 | [ICMPv6 ping and error messages](../Lab/Wireshark/Lab-01-ICMP/README.md) | [8 packets](../Lab/Wireshark/Lab-01-ICMP/Lab-01-ICMP.pcapng) |
+| 2 | [DNS queries, replies and client ports](../Lab/Wireshark/Lab-02-DNS/README.md) | [2 packets](../Lab/Wireshark/Lab-02-DNS/Lab-02-DNS.pcapng) |
+
+**Next practical** — Identify SYN, SYN/ACK and ACK in a single TCP connection.
+
 ## Required practical skills
 
-- [ ] Select the correct capture interface.
-- [ ] Start and stop a packet capture.
-- [ ] Identify source and destination IP addresses.
-- [ ] Identify source and destination ports.
+- [x] Select the correct capture interface.
+- [x] Start and stop a packet capture.
+- [x] Identify source and destination IP addresses.
+- [x] Identify source and destination ports.
 - [ ] Understand TCP: SYN, SYN/ACK, ACK, FIN and RST.
 - [ ] Analyse DNS, TCP, UDP, HTTP/HTTPS and ICMP traffic.
-- [ ] Use display filters.
+- [x] Use display filters.
 - [ ] Follow a TCP stream.
 - [ ] Identify suspicious traffic and write a SOC conclusion.
-- [ ] Save a pcapng file as evidence.
+- [x] Save a pcapng file as evidence.
 
 ## Filters to practise
 
