@@ -1,6 +1,6 @@
 # Wireshark Module — SOC Analyst Learning Path
 
-**Status:** Planned next module
+**Status:** In progress — Videos 1 and 2 completed
 **Goal:** Learn practical Wireshark packet capture and analysis for entry-level SOC investigations.
 
 ## Source playlist
@@ -15,8 +15,8 @@ These are **direct links to the individual videos** from the playlist.
 
 ### Foundation
 
-- [ ] [Video 1 — Wireshark Tutorial for Beginners: Capture Network Traffic](https://www.youtube.com/watch?v=byL8VMEMC0M) — 52:36
-- [ ] [Video 2 — Wireshark Tutorial for Beginners: Part 2](https://www.youtube.com/watch?v=lSLA7IUuja0) — 50:44
+- [x] [Video 1 — Wireshark Tutorial for Beginners: Capture Network Traffic](https://www.youtube.com/watch?v=byL8VMEMC0M) — 52:36
+- [x] [Video 2 — Wireshark Tutorial for Beginners: Part 2](https://www.youtube.com/watch?v=lSLA7IUuja0) — 50:44
 - [ ] [Video 27 — Wireshark Tutorial for Beginners With Live Demo](https://www.youtube.com/watch?v=8I3bazzp3Xw) — 57:47
 - [ ] [Video 28 — Wireshark Basic to Advanced: Part 1](https://www.youtube.com/watch?v=JmsojC66XhM) — 24:46
 - [ ] [Video 29 — Wireshark Basic to Advanced: Part 2](https://www.youtube.com/watch?v=RS8mcsb2Qu0) — 28:02
