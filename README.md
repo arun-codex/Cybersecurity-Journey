@@ -4,7 +4,7 @@ A 6-month structured, self-paced course to build job-ready **SOC / Blue Team / S
 
 - **Career direction:** SOC Analyst / Blue Team
 - **Primary study lane:** Networking, Linux, Windows/Sysmon, Wireshark, Nmap, SIEM, Incident Response and Python.
-- **Current course checkpoint:** Month 2 — Day 12, Wireshark fundamentals.
+- **Current course checkpoint:** Month 2 — [Day 12, Wireshark fundamentals](Security/Wireshark-Module.md#day-12-labs).
 
 ## Full-time SOC Analyst L1 — 12-week job-readiness and application plan
 
@@ -18,7 +18,8 @@ Only the active work is listed here:
 
 - **Day 12 — Wireshark Fundamentals:** In progress
   - [Wireshark module and direct video path](Security/Wireshark-Module.md)
-  - Next practical — TCP three-way handshake
+  - [4 Wireshark labs and 5 sanitized captures](Lab/Wireshark/README.md) · [Latest — TCP FIN and RST](Lab/Wireshark/Lab-04-TCP-Termination/README.md)
+  - Next practical — Lab 5, TCP retransmissions and duplicate ACKs
 
 Completed days are recorded in the module history below.
 
@@ -27,7 +28,7 @@ Completed days are recorded in the module history below.
 | Module | Focus areas | Timeline | Status |
 |---|---|---:|---|
 | [Networking](Networking/README.md) | OSI/TCP-IP models, IP addressing, subnetting, ports, protocols and packet analysis | Month 1 | ✅ Completed |
-| [Linux](Linux/README.md) | Filesystem, permissions, users/groups, processes and Bash | Week 3 | ✅ Completed |
+| [Linux](Linux/README.md) | Filesystem, permissions, users/groups, processes and Bash | Days 8–10 | ✅ Completed |
 | [Security Fundamentals, Wireshark & Nmap](Security/README.md) | CIA triad, authentication, MITRE ATT&CK, Wireshark, Nmap and OWASP Top 10 | **Day 12 / Month 2** | 🟡 In progress |
 | SOC, Windows & Sysmon | Event Viewer, Sysmon telemetry, alert triage and SOC investigations | Month 3 | ⚪ Upcoming |
 | SIEM, Log Analysis & Python | Microsoft Sentinel/Splunk, detections, log parsing and automation | Month 4 | ⚪ Upcoming |
@@ -35,7 +36,7 @@ Completed days are recorded in the module history below.
 
 **Status key:** ✅ Completed · 🟡 In progress · ⚪ Upcoming
 
-## Completed Module History
+## Module History and Roadmap
 
 ### 1. [Networking](Networking/README.md) *(Completed)*
 - [Day 01 — Environment Setup](Networking/Day-01-Environment-Setup.md)
@@ -81,8 +82,8 @@ Study → practise → document evidence → review mistakes → commit.
 
 ## Daily Notes & Labs
 
+- 2027-01-01 — Wireshark · [Lab 3 — TCP handshake](Lab/Wireshark/Lab-03-TCP-Handshake/README.md) · [Lab 4 — TCP termination and resets](Lab/Wireshark/Lab-04-TCP-Termination/README.md)
 - 2026-12-31 — Wireshark · [Lab 1 — ICMPv6 ping](Lab/Wireshark/Lab-01-ICMP/README.md) · [Lab 2 — DNS investigation](Lab/Wireshark/Lab-02-DNS/README.md)
-
 - [2026-12-12 — Linux Auth Log Triage: SSH Brute-Force & Sudo Abuse](Lab/2026-12-12-Linux-Auth-Log-Brute-Force-Triage.md)
 - [2026-12-10 — DNS Tunneling & Exfiltration Detection](Lab/2026-12-10-DNS-Tunneling-and-Exfiltration-Detection.md)
 - [2026-12-07 — Wireshark TCP Handshake & RST Analysis](Lab/2026-12-07-Wireshark-TCP-Handshake-and-RST-Analysis.md)

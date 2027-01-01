@@ -1,6 +1,7 @@
 # Wireshark Module — SOC Analyst Learning Path
 
-**Status:** In progress — Videos 1 and 2 completed
+**Status:** In progress — 2 of 11 selected videos watched · [4 labs documented](../Lab/Wireshark/README.md)
+
 **Goal:** Learn practical Wireshark packet capture and analysis for entry-level SOC investigations.
 
 ## Source playlist
@@ -38,8 +39,10 @@ Open the notes for the investigation steps, results and corrections. The capture
 |---|---|---|
 | 1 | [ICMPv6 ping and error messages](../Lab/Wireshark/Lab-01-ICMP/README.md) | [8 packets](../Lab/Wireshark/Lab-01-ICMP/Lab-01-ICMP.pcapng) |
 | 2 | [DNS queries, replies and client ports](../Lab/Wireshark/Lab-02-DNS/README.md) | [2 packets](../Lab/Wireshark/Lab-02-DNS/Lab-02-DNS.pcapng) |
+| 3 | [TCP three-way handshake](../Lab/Wireshark/Lab-03-TCP-Handshake/README.md) | [3 packets](../Lab/Wireshark/Lab-03-TCP-Handshake/Lab-03-Handshake.pcapng) |
+| 4 | [Graceful close and client reset](../Lab/Wireshark/Lab-04-TCP-Termination/README.md) | [FIN · 3 packets](../Lab/Wireshark/Lab-04-TCP-Termination/Lab-04-FIN.pcapng) · [RST · 3 packets](../Lab/Wireshark/Lab-04-TCP-Termination/Lab-04-RST.pcapng) |
 
-**Next practical** — Identify SYN, SYN/ACK and ACK in a single TCP connection.
+**Next practical** — Lab 5, TCP retransmissions and duplicate ACKs. Then practise UDP, HTTP/HTTPS and a short SOC investigation report.
 
 ## Required practical skills
 
@@ -47,7 +50,7 @@ Open the notes for the investigation steps, results and corrections. The capture
 - [x] Start and stop a packet capture.
 - [x] Identify source and destination IP addresses.
 - [x] Identify source and destination ports.
-- [ ] Understand TCP: SYN, SYN/ACK, ACK, FIN and RST.
+- [x] Identify SYN, SYN/ACK, ACK, FIN and RST in TCP conversations.
 - [ ] Analyse DNS, TCP, UDP, HTTP/HTTPS and ICMP traffic.
 - [x] Use display filters.
 - [ ] Follow a TCP stream.
@@ -65,6 +68,7 @@ Open the notes for the investigation steps, results and corrections. The capture
     ip.addr == YOUR_IP
     tcp.port == 443
     tcp.flags.syn == 1
+    tcp.flags.fin == 1
     tcp.flags.reset == 1
     dns.qry.name
 

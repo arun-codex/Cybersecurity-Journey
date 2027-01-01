@@ -1,6 +1,6 @@
 # Lab 2 — Matching a DNS query and response
 
-[Wireshark module](../../../Security/Wireshark-Module.md) · [Previous lab — ICMP](../Lab-01-ICMP/README.md)
+[Wireshark module](../../../Security/Wireshark-Module.md) · [Previous lab — ICMP](../Lab-01-ICMP/README.md) · [Next lab — TCP handshake](../Lab-03-TCP-Handshake/README.md)
 
 **Day 12 · 31 December 2026**  
 [Download the sanitized DNS capture](Lab-02-DNS.pcapng) and open it in Wireshark.
