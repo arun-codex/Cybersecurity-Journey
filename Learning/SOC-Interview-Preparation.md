@@ -4,6 +4,8 @@ A living record of interview practice, organized by topic. The objective is to e
 
 ## Practice method
 
+**Study scope:** Base each session on the previous day's actual, verified course study. If no study was recorded yesterday, review the latest confirmed topic rather than introducing material outside the syllabus. The roadmap is a future reference only; topics remain locked until studied. Ask one question at a time in simple English.
+
 1. Ask one interview question or give one realistic SOC scenario.
 2. Answer independently in simple English.
 3. Review technical accuracy and missing checks.
@@ -51,7 +53,7 @@ Learning points: preserve evidence, escalate, temporarily disable the account wh
 
 [Detailed practice note](2027-01-02-SOC-Interview-Practice.md)
 
-## Next practice (not completed)
+## Next practice (not completed; only when covered in actual study)
 
 - Explain TCP termination using FIN and RST and distinguish a normal reset from evidence requiring further investigation.
 - Describe the difference between a brute-force attempt and confirmed compromise.
